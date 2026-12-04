@@ -24,10 +24,11 @@
 </p>
 
 <p align="center">
-  ──────────　🆕 <b>2026-11-13 更新</b>　──────────<br>
-  <a href="topics/07-open-source-projects.md"><b>机器人系统与开源硬件</b></a>　新增 5 个项目<br>
-  🧍 人形：<a href="topics/07-open-source-projects.md#project-bambot">Bambot</a>（SO-100 加 LeKiwi 拼装，约 300 美元）、<a href="topics/07-open-source-projects.md#project-microban">Microban</a>（30 厘米全 3D 打印，19 个 Dynamixel）、<a href="topics/07-open-source-projects.md#project-otto-diy">Otto DIY</a>（四个舵机入门）<br>
-  🤖 移动双臂：<a href="topics/07-open-source-projects.md#project-xlerobot">XLeRobot</a>（约 660 美元，4 小时装完）　🔌 桌面：<a href="topics/07-open-source-projects.md#project-reachy-mini">Reachy Mini</a>（应用商店直接接大模型）
+  ──────────　🆕 <b>2026-12-04 更新</b>　──────────<br>
+  <a href="topics/07-open-source-projects.md"><b>机器人系统与开源硬件</b></a>　新增 30 个项目<br>
+  🧍 人形：<a href="topics/07-open-source-projects.md#project-nvlabs-gr00t-wholebodycontrol">GR00T-WholeBodyControl</a>（NVIDIA 全身控制平台）、<a href="topics/07-open-source-projects.md#project-roboparty-rp1">RP1</a>（全栈开源人形）、<a href="topics/07-open-source-projects.md#project-roboparty-roboto-origin">Roboto Origin</a>（手搓开源人形原型机）<br>
+  🦾 四足与机械臂：<a href="topics/07-open-source-projects.md#project-dorianborian-sesame-robot">Sesame</a>、<a href="topics/07-open-source-projects.md#project-ace-trump-tech-mindpaw">MindPaw</a>、<a href="topics/07-open-source-projects.md#project-chvmp-champ">CHAMP</a>、<a href="topics/07-open-source-projects.md#project-seeed-projects-rebot-devarm">reBot DevArm</a>、<a href="topics/07-open-source-projects.md#project-source-robotics-faze4-robotic-arm">Faze4</a> 等<br>
+  👁️ 感知、模型与训练：<a href="topics/07-open-source-projects.md#project-koide3-glim">GLIM</a>、<a href="topics/07-open-source-projects.md#project-prbonn-kiss-icp">KISS-ICP</a>、<a href="topics/07-open-source-projects.md#project-starvla-starvla">StarVLA</a>、<a href="topics/07-open-source-projects.md#project-dimensionalos-dimos">dimOS</a>、<a href="topics/07-open-source-projects.md#project-tianxingchen-embodied-ai-guide">Embodied-AI-Guide</a> 等
 </p>
 
 

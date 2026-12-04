@@ -23,10 +23,11 @@
 </p>
 
 <p align="center">
-  ──────────　🆕 <b>2026-11-13 Update</b>　──────────<br>
-  <a href="07-open-source-projects_EN.md"><b>Robot Systems &amp; Open-Source Hardware</b></a>　5 new projects<br>
-  🧍 Humanoids: <a href="07-open-source-projects_EN.md#project-bambot">Bambot</a> (an SO-100 arm plus a LeKiwi base, about $300), <a href="07-open-source-projects_EN.md#project-microban">Microban</a> (a 30 cm fully printable humanoid with 19 Dynamixels), <a href="07-open-source-projects_EN.md#project-otto-diy">Otto DIY</a> (four servos to start)<br>
-  🤖 Mobile dual-arm: <a href="07-open-source-projects_EN.md#project-xlerobot">XLeRobot</a> (about $660, under four hours)　🔌 Desktop: <a href="07-open-source-projects_EN.md#project-reachy-mini">Reachy Mini</a> (an app store wired to LLMs)
+  ──────────　🆕 <b>2026-12-04 Update</b>　──────────<br>
+  <a href="07-open-source-projects_EN.md"><b>Robot Systems &amp; Open-Source Hardware</b></a>　30 new projects<br>
+  🧍 Humanoids: <a href="07-open-source-projects_EN.md#project-nvlabs-gr00t-wholebodycontrol">GR00T-WholeBodyControl</a> (NVIDIA whole-body control), <a href="07-open-source-projects_EN.md#project-roboparty-rp1">RP1</a> (full-stack open humanoid), <a href="07-open-source-projects_EN.md#project-roboparty-roboto-origin">Roboto Origin</a> (DIY open humanoid prototype)<br>
+  🦾 Quadrupeds &amp; arms: <a href="07-open-source-projects_EN.md#project-dorianborian-sesame-robot">Sesame</a>, <a href="07-open-source-projects_EN.md#project-ace-trump-tech-mindpaw">MindPaw</a>, <a href="07-open-source-projects_EN.md#project-chvmp-champ">CHAMP</a>, <a href="07-open-source-projects_EN.md#project-seeed-projects-rebot-devarm">reBot DevArm</a>, <a href="07-open-source-projects_EN.md#project-source-robotics-faze4-robotic-arm">Faze4</a> and more<br>
+  👁️ Perception, models &amp; training: <a href="07-open-source-projects_EN.md#project-koide3-glim">GLIM</a>, <a href="07-open-source-projects_EN.md#project-prbonn-kiss-icp">KISS-ICP</a>, <a href="07-open-source-projects_EN.md#project-starvla-starvla">StarVLA</a>, <a href="07-open-source-projects_EN.md#project-dimensionalos-dimos">dimOS</a>, <a href="07-open-source-projects_EN.md#project-tianxingchen-embodied-ai-guide">Embodied-AI-Guide</a> and more
 </p>
 
 
