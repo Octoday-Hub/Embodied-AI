@@ -13,11 +13,36 @@ projects suited to their needs.
 
 **🆕 New This Round (jump straight to the project)**
 
-  - 🤖 [XLeRobot](#project-xlerobot) — a dual-arm mobile home robot on the LeRobot stack, about $660 for the base build and under four hours to assemble
-  - 🔌 [Reachy Mini](#project-reachy-mini) — Pollen and Hugging Face's desktop robot, with an app store that plugs straight into LLMs
-  - 🧍 [Bambot](#project-bambot) — a humanoid assembled from an SO-100 arm and a LeKiwi base for about $300
-  - 🧍 [Microban](#project-microban) — a 30 cm humanoid from the University of Bordeaux, 19 Dynamixels and fully 3D-printable
-  - 🧍 [Otto DIY](#project-otto-diy) — the lowest-barrier humanoid entry, four servos and a few dozen dollars to build one
+  - 🧍 [Poppy Humanoid](#project-poppy-humanoid) — the classic 25-DoF 3D-printed humanoid, a European maker-education benchmark
+  - 🧍 [Zeroth-01 Bot](#project-zeroth-bot) — 3D-printed humanoid platform spanning hardware, SDK, MuJoCo and RL sim-to-real
+  - 🧍 [HOPEJr](#project-hopejr) — full-scale DIY humanoid with dexterous hands, LeRobot integration and exoskeleton teleoperation
+  - 🐕 [Stanford Pupper](#project-stanford-pupper) — Stanford’s classic low-cost quadruped with a full video course and gait library
+  - 🐕 [Stanford Doggo](#project-stanford-doggo) — a highly dynamic quadruped that jumps and flips, with machining drawings and custom PCBs
+  - 🐕 [D1 Quadruped](#project-d1-quadruped) — hardware and ecosystem hub for an open research quadruped, linking data generation, training and deployment
+  - 🦾 [SO-101](#project-so-101) — LeRobot’s hottest low-cost leader-follower arm, a six-servo data loop
+  - 🦾 [OpenArm](#project-openarm) — 7-DoF open humanoid arm with ROS 2, MuJoCo, Isaac Lab and teleoperation tutorials
+  - 🦾 [PAROL6](#project-parol6) — 3D-printed desktop 6-axis arm with industrial-grade software and 0.1 mm repeatability
+  - 🚗 [JPL Open Source Rover](#project-jpl-open-source-rover) — NASA JPL’s build-it-yourself six-wheel Mars rover with rocker-bogie suspension
+  - 🚗 [OpenBot](#project-openbot) — ultra-low-cost mobile robot that uses an Android phone as its brain
+  - 🚗 [Micro-Wheeled_leg-Robot](#project-micro-wheeled-leg-robot) — the smallest desktop two-wheeled-leg robot with underactuated balancing and jumping
+  - 👁️ [pySLAM](#project-pyslam) — hybrid Python/C++ visual SLAM with a unified mono/stereo/RGB-D pipeline
+  - 👁️ [MonoGS](#project-monogs) — Gaussian-Splatting SLAM from CVPR 2024 with photo-realistic reconstruction
+  - 👁️ [Kimera-VIO](#project-kimera-vio) — MIT’s real-time visual-inertial odometry with loop closure and semantic meshes on CPU
+  - 👁️ [SLAM Toolbox](#project-slam-toolbox) — 2D LiDAR SLAM for ROS 2 with lifelong mapping and large-scale localisation
+  - 👁️ [LIBERO](#project-libero) — lifelong manipulation benchmark with 130 tasks and comparable metrics
+  - 👁️ [SERL](#project-serl) — sample-efficient real-robot RL suite for fine insertion on a Franka
+  - 🧠 [Kairos World Model](#project-kairos-world-model) — embodied world model predicting action outcomes with imaginary rollouts
+  - 🧠 [OpenDM](#project-opendm) — open-world embodied foundation model co-training open-vocabulary semantics and actions
+  - 🧠 [NVIDIA Isaac GR00T](#project-isaac-gr00t) — NVIDIA’s generalist robot foundation model with a dual-system architecture
+  - 🧩 [MCAP](#project-mcap) — serialization-agnostic robot log container with streaming writes and indexing
+  - 🧩 [Rerun](#project-rerun) — multimodal visualisation and query SDK aligning images, point clouds and joints on a timeline
+  - 🏋️ [robot_lab](#project-robot-lab) — Isaac Lab-based legged-RL extension library with ready tasks and assets
+  - 🏋️ [walk-these-ways](#project-walk-these-ways) — Unitree Go1 sim-to-real starter kit with domain randomisation and parallel PPO
+  - 🏋️ [PBHC](#project-pbhc) — official KungfuBot implementation teaching G1 Tai Chi and martial-arts moves
+  - 🎮 [GELLO](#project-gello) — low-cost universal teleoperation leader supporting 7 arm types
+  - 🎮 [Koch v1.1](#project-koch-v1-1) — entry-level LeRobot leader-follower arm with 12 Dynamixels
+  - 🎮 [human2humanoid](#project-human2humanoid) — real-time whole-body plus dual-hand teleoperation distilled into deployable policies
+  - 📚 [ROS Motion Planning](#project-ros-motion-planning) — 20+ ROS planner plugins with visual comparison scenes
 
 
 **🤖 Robot Projects (sorted alphabetically)**
@@ -53,6 +78,99 @@ along with related hardware resources.
 #### Humanoid Robots
 
 
+<a id="project-poppy-humanoid"></a>
+
+<p align="center">
+  <img src="datasets-img/poppy-humanoid.jpg"
+       alt="Poppy Humanoid"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. Poppy Humanoid</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A classic open-source, 3D-printed humanoid with 25 degrees of freedom, long used for robotics education, human-robot interaction and morphology research.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>25 DoF in total (12 in the legs, 8 in the arms, 3 in the torso, 2 in the head) with fully 3D-printable structure; DYNAMIXEL MX-series bus servos driven through the Pypot library, with graphical programming and Jupyter notebooks; V-REP/Gazebo simulation and URDF models for kinematics, dynamics and morphology experiments; a rich education and community ecosystem, making it one of Europe's most mature open humanoid platforms.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>The official BOM lists 25 DYNAMIXEL MX-series bus servos (MX-64 class at the high-torque waist joints, MX-28 class elsewhere), a USB2Dynamixel or USB2AX adapter and a 12V supply; a Raspberry Pi 3/4 or a PC can act as host; structural parts are mainly PLA 3D prints.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/poppy-project/poppy-humanoid">poppy-humanoid</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-zeroth-bot"></a>
+
+<p align="center">
+  <img src="datasets-img/zeroth-bot.jpg"
+       alt="Zeroth-01 Bot"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. Zeroth-01 Bot</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A 3D-printed open-source humanoid platform covering hardware, SDK, MuJoCo simulation and reinforcement-learning sim-to-real.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>All structural parts are 3D printed, with an open BOM and assembly guide and a controllable total cost; an RL training pipeline plus MuJoCo environments connect training and policy export to real-robot deployment; a home-grown Python SDK unifies servo, IMU and sensor access for easy extension; the build is split into steps matched to student and maker skill levels, making it a good first humanoid body.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>A dozen-plus Feetech bus servos drive the limbs and torso, with a bus servo driver board, a Raspberry Pi-class host, an IMU and a 3S battery pack; structure is 3D printed and a USB camera is optional; the BOM and assembly tutorial are published with the repo.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/zeroth-robotics/zeroth-bot">zeroth-bot</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-hopejr"></a>
+
+<p align="center">
+  <img src="datasets-img/hopejr.jpg"
+       alt="HOPEJr"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. HOPEJr</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A DIY full-scale open-source humanoid project with a complete body, dexterous hands, LeRobot integration and a teleoperation exoskeleton.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Full-scale humanoid with mechanical CAD, 3D-print files and custom PCBs published, assembled module by module; HOPE dexterous hands and wrist mechanisms support manipulation and grasping experiments; LeRobot integration enables 1:1-joint-mapping exoskeleton teleoperation, data recording and imitation-learning training; MuJoCo simulation and URDF models share the same control interface with the real robot.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>The full-scale body is mostly 3D printed, with bus motors at the joints (the newer revision uses Robstride 02), custom motor-driver and power-distribution PCBs, an IMU and cameras; assembly and wiring are documented per module, and electrical connections require no soldering.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/therobotstudio/hopejr">hopejr</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-agibot-x1"></a>
 
 <p align="center">
@@ -61,7 +179,7 @@ along with related hardware resources.
        height="300">
 </p>
 
-<h3 align="center"><strong>01. AgiBot X1</strong></h3>
+<h3 align="center"><strong>04. AgiBot X1</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -93,7 +211,7 @@ Related resources: <a href="https://aimrt.org/">AimRT 官方文档</a>
        alt="Berkeley Humanoid Lite V1 humanoid robot"
        height="300">
 </p>
-<h3 align="center"><strong>02. Berkeley Humanoid Lite V1</strong>
+<h3 align="center"><strong>05. Berkeley Humanoid Lite V1</strong>
 </h3>
 <table width="100%">
 <tbody>
@@ -147,7 +265,7 @@ Humanoid Lite</a>
        height="300">
 </p>
 
-<h3 align="center"><strong>03. EngineAI Humanoid</strong></h3>
+<h3 align="center"><strong>06. EngineAI Humanoid</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -174,7 +292,7 @@ Related resources: <a href="https://github.com/mit-biomimetics/Cheetah-Software"
 
 <a id="project-fourier-n1"></a>
 
-<h3 align="center"><strong>04. Fourier N1</strong></h3>
+<h3 align="center"><strong>07. Fourier N1</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -207,7 +325,7 @@ Related resources: <a href="https://fftai.github.io/fourier-grx-N1/">Grex 文档
        height="300">
 </p>
 
-<h3 align="center"><strong>05. K-Bot</strong></h3>
+<h3 align="center"><strong>08. K-Bot</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -240,7 +358,7 @@ Related resources: <a href="https://url.kscale.dev/docs">官方文档</a> · <a 
        height="300">
 </p>
 
-<h3 align="center"><strong>06. OpenLoong 青龙</strong></h3>
+<h3 align="center"><strong>09. OpenLoong 青龙</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -273,7 +391,7 @@ Related resources: <a href="https://github.com/loongOpen/OpenLoong-Framework">�
        height="300">
 </p>
 
-<h3 align="center"><strong>07. PhoneBot</strong></h3>
+<h3 align="center"><strong>10. PhoneBot</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -305,7 +423,7 @@ Related resources: [Paper arXiv:2610.08737](https://arxiv.org/abs/2610.08737)
        alt="ToddlerBot 2.0 humanoid robot"
        height="300">
 </p>
-<h3 align="center"><strong>08. ToddlerBot 2.0</strong>
+<h3 align="center"><strong>11. ToddlerBot 2.0</strong>
 </h3>
 <table width="100%">
 <tbody>
@@ -361,7 +479,7 @@ Documentation</a>
        height="300">
 </p>
 
-<h3 align="center"><strong>09. Unitree Qmini</strong></h3>
+<h3 align="center"><strong>12. Unitree Qmini</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -393,7 +511,7 @@ Related resources: <a href="https://github.com/unitreerobotics/Qmini/blob/main/Q
        height="300">
 </p>
 
-<h3 align="center"><strong>10. Bambot</strong></h3>
+<h3 align="center"><strong>13. Bambot</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -426,7 +544,7 @@ Related resources: official site <a href="https://bambot.org">bambot.org</a> · 
        height="300">
 </p>
 
-<h3 align="center"><strong>11. Microban</strong></h3>
+<h3 align="center"><strong>14. Microban</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -459,7 +577,7 @@ Related resources: <a href="https://github.com/Rhoban/microban/blob/main/docs/bo
        height="300">
 </p>
 
-<h3 align="center"><strong>12. Otto DIY</strong></h3>
+<h3 align="center"><strong>15. Otto DIY</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -491,6 +609,99 @@ Related resources: official site <a href="https://www.ottodiy.com/">ottodiy.com<
 #### Quadruped Robots
 
 
+<a id="project-stanford-pupper"></a>
+
+<p align="center">
+  <img src="datasets-img/stanford-pupper.jpg"
+       alt="Stanford Pupper"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. Stanford Pupper</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>Stanford Student Robotics' open quadruped series (Pupper/Woofer), known for low cost, a full course and high reproducibility.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Twelve high-torque servos form 3-DoF legs that can trot, climb obstacles and jump; step-by-step video lessons cover CAD assembly, wiring, firmware flashing and gait tuning; a Python gait library and gamepad teleoperation make classroom demos and extension easy; 3D-printed parts plus off-the-shelf hardware keep repair and replacement cheap, ideal for repeated assembly; the repo also points to the newer Pupper v3 (brushless motors, Raspberry Pi 5, RL gaits).</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>The classic Pupper build uses 12 servos (3 DoF per leg), a Raspberry Pi host, a PWM servo driver board and a 3S battery, with 3D-printed body and legs and optional IMU/camera; later official revisions move to brushless motors and a Raspberry Pi 5 — check the repo for details.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/stanfordroboticsclub/stanfordquadruped">stanfordquadruped</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-stanford-doggo"></a>
+
+<p align="center">
+  <img src="datasets-img/stanford-doggo.jpg"
+       alt="Stanford Doggo"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. Stanford Doggo</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>Stanford's open high-agility quadruped, known for jumping performance and its force-control architecture (the repo is end-of-life and points to Pupper v3).</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Quasi-direct-drive brushless motors and high-torque-density joints give each leg enough thrust for jumping and flight phases; a force-control architecture runs feedback on all four legs and absorbs landing impacts in the motor current loop; machined-part drawings, custom motor-driver and main-control PCBs, and a full BOM are public; gait, jump and trot controller code makes it a teaching case for highly dynamic locomotion.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>12 quasi-direct-drive brushless motors, custom driver boards (DRV8323-class three-phase drive plus an STM32 controller, PCB public), hip position sensors and optional foot force sensors, and a 6S battery; leg links are machined carbon fibre/aluminium, so some machining capability is required.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/nate711/stanforddoggoproject">stanforddoggoproject</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-d1-quadruped"></a>
+
+<p align="center">
+  <img src="datasets-img/d1-quadruped.jpg"
+       alt="D1 Quadruped"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. D1 Quadruped</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>The hardware-resource and ecosystem hub for the open research quadruped D1: mechanical models, manufacturing drawings, BOM and BMS are all open, linked to three software repos for data generation, policy training and real-robot deployment.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>A 12-DoF quadruped with a machined aluminium trunk and 3D-printed joint parts, with full STEP/STL and leg manufacturing drawings public; BOM, battery-management-system PCB and STM32 firmware are also open for full-robot reproduction; software is split into D1_Legged_mpc_amp (motion-data generation), D1_HIMLoco (policy training) and D1_rl_sar (deployment) for a complete pipeline; deployment supports MuJoCo verification, Jetson Orin with USB-CANFD real-robot runtime and ONNX policy import.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>12 joint motors (BLDC with low-ratio gearboxes) and CAN-bus drivers, a Jetson Orin-class host, IMU and magnetic encoders, and a 24V battery pack; aluminium trunk parts and 3D-printed joint parts follow the official drawings, and the BMS board must be fabricated and flashed by the builder.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/navbothub/d1">d1</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-open-duck-mini"></a>
 
 <table width="100%">
@@ -506,7 +717,7 @@ Related resources: official site <a href="https://www.ottodiy.com/">ottodiy.com<
 </td>
 </tr>
 </table>
-<h3 align="center"><strong>01. Open Duck Mini v2</strong>
+<h3 align="center"><strong>04. Open Duck Mini v2</strong>
 </h3>
 <table width="100%">
 <tbody>
@@ -562,7 +773,7 @@ Mini v2</a>
        height="300">
 </p>
 
-<h3 align="center"><strong>02. OpenCat</strong></h3>
+<h3 align="center"><strong>05. OpenCat</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -595,7 +806,7 @@ Related resources: <a href="https://www.petoi.com/pages/bittle-x-robot-dog-simul
        height="300">
 </p>
 
-<h3 align="center"><strong>03. RIG-Puppy</strong></h3>
+<h3 align="center"><strong>06. RIG-Puppy</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -628,7 +839,7 @@ Related resources: [Official wiki](https://wiki.xgorobot.com/kb/pet-puppy)
        height="300">
 </p>
 
-<h3 align="center"><strong>04. XGO-Duck</strong></h3>
+<h3 align="center"><strong>07. XGO-Duck</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -661,7 +872,7 @@ Related resources: <a href="https://www.arduino.cc/en/software/">Arduino IDE</a>
        height="300">
 </p>
 
-<h3 align="center"><strong>05. 宇树科技四足机器人 ROS</strong></h3>
+<h3 align="center"><strong>08. 宇树科技四足机器人 ROS</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -692,7 +903,7 @@ Related resources: <a href="https://www.arduino.cc/en/software/">Arduino IDE</a>
        height="300">
 </p>
 
-<h3 align="center"><strong>06. 小米 CyberDog</strong></h3>
+<h3 align="center"><strong>09. 小米 CyberDog</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -723,6 +934,99 @@ Related resources: <a href="https://github.com/MiRoboticsLab/cyberdog_ros2/wiki"
 #### Robotic Arms & Desktop Robots
 
 
+<a id="project-so-101"></a>
+
+<p align="center">
+  <img src="datasets-img/so-101.jpg"
+       alt="SO-101"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. SO-101</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>One of the most popular low-cost leader-follower arms in the LeRobot ecosystem, with the official repo maintaining drawings, firmware and tutorials for both SO-100 and SO-101.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Six Feetech bus servos per arm with 3D-printed parts and direct servo drive — no harmonic or planetary gearboxes, so the build barrier is low; the leader-follower pair teleoperates with identical kinematics, reading joint angles over USB serial straight into LeRobotDataset format; LeRobot provides full scripts for teleoperation, recording, training (ACT and others) and evaluation; parts are reusable with SO-100 and the LeKiwi mobile base, and community tutorials, print settings and calibration scripts are plentiful.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Each arm needs 6 Feetech STS3215 bus servos, a bus-servo control board, a 5V 6A supply and a USB-C cable; structural parts are PLA/PETG 3D prints with M4 screws and bearing sets; the leader and follower arms share the same structure and can be printed and assembled separately.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/therobotstudio/so-arm100">so-arm100</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-openarm"></a>
+
+<p align="center">
+  <img src="datasets-img/openarm.jpg"
+       alt="OpenArm"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. OpenArm</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A 7-DoF open humanoid arm platform for physical-AI research and deployment in contact-rich environments, covering bimanual setups, ROS 2, MuJoCo, Isaac Lab and teleoperation data collection.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>7 DoF per arm with human-scale proportions and high backdrivability for safe human-robot interaction; official CAN control library (openarm_can), ros2_control/MoveIt packages and MuJoCo and Isaac Lab simulation assets; dora-rs dataflow tutorials collect demonstrations with a KER leader arm, VR or WebXR; CAD, BOM and assembly docs are open, grippers and sensors are configurable, and an OpenArm Cell provides a standardised background and lighting setup for reproducible evaluation.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Seven quasi-direct-drive joint motors per arm with CAN-bus drivers and an industrial-PC host; the bimanual system adds two parallel grippers, aluminium/carbon-fibre arm bodies and a 48V power module; mechanical and electrical documentation lives in the official hardware repo and docs.openarm.dev.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/enactic/openarm">openarm</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-parol6"></a>
+
+<p align="center">
+  <img src="datasets-img/parol6.jpg"
+       alt="PAROL6"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. PAROL6</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A high-performance, 3D-printed desktop 6-axis arm designed like an industrial robot in its mechanics, control software and workflow.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>6-axis serial structure with about 408 mm reach, 0.5–1 kg payload, 0.1 mm repeatability and roughly 5.5 kg total weight; stepper motors with timing-belt reduction and PETG/ASA 3D-printed structural parts; the in-house PAROL Commander software resembles an industrial teach pendant and supports joint/Cartesian programming, queued execution and URDF export; Python API, ROS 2/MoveIt and several gripper interfaces are available, with official BOM, STL files, print settings and assembly videos.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Six closed-loop stepper motors with drivers, a custom Teensy 4.1-based control board with open firmware, and a 24V supply; PETG/ASA 3D-printed structure, timing belts and pulleys, bearings and screws, with swappable end effectors such as a parallel gripper.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/source-robotics/parol6-desktop-robot-arm">parol6-desktop-robot-arm</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-dummy-robot"></a>
 
 <p align="center">
@@ -731,7 +1035,7 @@ Related resources: <a href="https://github.com/MiRoboticsLab/cyberdog_ros2/wiki"
        height="300">
 </p>
 
-<h3 align="center"><strong>01. Dummy-Robot</strong></h3>
+<h3 align="center"><strong>04. Dummy-Robot</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -764,7 +1068,7 @@ Related resources: introduction videos on Bilibili and YouTube (search "稚晖�
        height="300">
 </p>
 
-<h3 align="center"><strong>02. ElectronBot 迷你桌面机器人</strong></h3>
+<h3 align="center"><strong>05. ElectronBot 迷你桌面机器人</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -797,7 +1101,7 @@ Related resources: <a href="https://www.bilibili.com/video/BV1eR4y1w7uj">Bilibil
        height="300">
 </p>
 
-<h3 align="center"><strong>03. RIG-Arm</strong></h3>
+<h3 align="center"><strong>06. RIG-Arm</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -830,7 +1134,7 @@ Related resources: [Official wiki](https://wiki.xgorobot.com/kb/pet-arm) · [Mak
        height="300">
 </p>
 
-<h3 align="center"><strong>04. RIG-Hover</strong></h3>
+<h3 align="center"><strong>07. RIG-Hover</strong></h3>
 <table width="100%">
 <tbody>
 <tr>
@@ -885,7 +1189,7 @@ Tool](https://tools.luwudynamics.ai)
        height="300">
 </p>
 
-<h3 align="center"><strong>05. vlm_arm</strong></h3>
+<h3 align="center"><strong>08. vlm_arm</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -918,7 +1222,7 @@ Related resources: <a href="https://www.bilibili.com/video/BV1Cn4y1R7V2">Concept
        height="300">
 </p>
 
-<h3 align="center"><strong>06. Xiaochujun Dexterous Hand</strong></h3>
+<h3 align="center"><strong>09. Xiaochujun Dexterous Hand</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -950,7 +1254,7 @@ Related resources: search 「小楚君CC」 on major video platforms
        height="300">
 </p>
 
-<h3 align="center"><strong>07. Reachy Mini</strong></h3>
+<h3 align="center"><strong>10. Reachy Mini</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -980,6 +1284,99 @@ Related resources: app marketplace on <a href="https://hf.co/reachy-mini/">Huggi
 #### Mobile Robots
 
 
+<a id="project-jpl-open-source-rover"></a>
+
+<p align="center">
+  <img src="datasets-img/jpl-open-source-rover.jpg"
+       alt="JPL Open Source Rover"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. JPL Open Source Rover</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>NASA JPL's build-it-yourself six-wheel Mars rover platform with rocker-bogie suspension and six-wheel Ackermann steering, ideal for learning mobile robotics, navigation and mechanical design.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Reproduced from consumer off-the-shelf parts plus 3D prints, so most parts fit on a desktop printer; the full rocker-bogie suspension and six-wheel Ackermann steering are preserved to study obstacle climbing and suspension geometry; controller and firmware are open, letting builders switch between different off-road control strategies; official step-by-step assembly guides, BOM and a pitfalls list make it a cost-controlled hands-on rover project.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>About 10 motors in total (6 wheel drive plus 4 steering) with an Arduino host, motor/servo driver boards and a 12V battery pack; structure uses standard aluminium extrusion, 3D prints and LEGO-style hubs — see the official BOM for exact parts.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/nasa-jpl/open-source-rover">open-source-rover</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-openbot"></a>
+
+<p align="center">
+  <img src="datasets-img/openbot.jpg"
+       alt="OpenBot"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. OpenBot</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>An ultra-low-cost open-source mobile robot that uses an Android smartphone as its brain, with a build cost down to the 50-dollar range.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>The phone provides compute plus camera, gyroscope and GPS sensing for visual navigation and person following; Arduino firmware, an Android app and Python training scripts cover teleoperation, object following, person following and autonomous navigation; the OpenBot dataset and an end-to-end neural-network training pipeline are provided for direct reproduction; two tiers exist, with OpenBot-Lite replacing the Arduino by a PCB to cut cost further.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>One Android phone as host and camera, an Arduino Nano or the official OpenBot PCB, two TT motors with encoders and an L298N driver board, a 7.4V battery pack, and a 3D-printed chassis and phone mount; Bluetooth module and charger are optional.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/ob-f/openbot">openbot</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-micro-wheeled-leg-robot"></a>
+
+<p align="center">
+  <img src="datasets-img/micro-wheeled-leg-robot.jpg"
+       alt="Micro-Wheeled_leg-Robot"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. Micro-Wheeled_leg-Robot</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>Billed as the world's smallest desktop two-wheeled-leg robot, balancing, jumping and stabilising on two wheels plus two telescoping legs — aimed at teaching and low-cost balance-control experiments.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>An underactuated wheel-legged design that shifts its centre of mass by extending the legs to self-balance and jump; LQR and state-feedback omnidirectional balancing keeps it stable at desktop scale; an ESP32 controller with WebSocket web debugging supports gamepad teleoperation and live attitude plots; 3D-printed structure and STEP/CAD models are fully open for complete reproduction.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>ESP32 main board, L6234 brushless drivers, two hub motors and two joint motors (simpleFOC), an MPU6050 IMU and a battery pack; the 3D-printed structure has around 100 parts, and the official BOM and assembly tutorial are provided.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/mushibo/micro-wheeled_leg-robot">micro-wheeled_leg-robot</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-minirover"></a>
 
 <p align="center">
@@ -988,7 +1385,7 @@ Related resources: app marketplace on <a href="https://hf.co/reachy-mini/">Huggi
        height="300">
 </p>
 
-<h3 align="center"><strong>01. MiniRover 火星车</strong></h3>
+<h3 align="center"><strong>04. MiniRover 火星车</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1021,7 +1418,7 @@ Related resources: <a href="https://www.bilibili.com/video/BV1ZA411e7Ff">Bilibil
        height="300">
 </p>
 
-<h3 align="center"><strong>02. ONE-Robot 独轮机器人</strong></h3>
+<h3 align="center"><strong>05. ONE-Robot 独轮机器人</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1053,7 +1450,7 @@ Related resources: <a href="https://www.bilibili.com/video/av89252261/">Bilibili
        height="300">
 </p>
 
-<h3 align="center"><strong>03. XLeRobot</strong></h3>
+<h3 align="center"><strong>06. XLeRobot</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1094,6 +1491,130 @@ related sensor resources.
 #### SLAM & Perception
 
 
+<a id="project-pyslam"></a>
+
+<p align="center">
+  <img src="datasets-img/pyslam.jpg"
+       alt="pySLAM"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. pySLAM</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A hybrid Python/C++ visual SLAM framework whose unified pipeline supports monocular, stereo and RGB-D cameras with a dozen-plus feature and loop-closure options.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>The front end can choose among SIFT, ORB, SuperPoint, D2Net and many other local features, combined with different global descriptors for loop closure; the unified VO/SLAM pipeline covers local mapping, loop-closure optimisation, dense point-cloud reconstruction and depth-estimation-based dense mapping; PyTorch modules enable depth prediction, instance segmentation and Gaussian-Splatting reconstruction; built-in 3D visualisation and dataset playback let it run offline on TUM, KITTI and EuRoC without ROS.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software: Ubuntu 20.04/22.04 with Python 3.8+, OpenCV, g2o, Pangolin, Eigen and optional PyTorch/CUDA; real-world capture needs a RealSense D435i-class depth camera or a stereo USB camera plus a laptop with USB3.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/luigifreda/pyslam">pyslam</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-monogs"></a>
+
+<p align="center">
+  <img src="datasets-img/monogs.jpg"
+       alt="MonoGS"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. MonoGS</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>Gaussian-Splatting SLAM that represents scenes with 3D Gaussians while jointly optimising camera poses and the map, yielding photo-realistic reconstructions (CVPR 2024 Highlight).</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>The map is represented by anisotropic 3D Gaussians, with tracking and mapping jointly optimising Gaussian geometry and camera pose; one codebase covers monocular, stereo and RGB-D input and supports both tracking-only and tracking-plus-mapping SLAM; mapping jointly optimises Gaussians, poses and exposure compensation with loop closure and online visualisation; Replica, TUM and EuRoC data configs and evaluation scripts are included.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software: Ubuntu 20.04+, PyTorch + CUDA and the diff-gaussian-rasterization differentiable rasteriser, requiring an NVIDIA GPU; real capture uses an RGB-D or stereo camera with a USB3 laptop or edge device.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/muskie82/monogs">monogs</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-kimera-vio"></a>
+
+<p align="center">
+  <img src="datasets-img/kimera-vio.jpg"
+       alt="Kimera-VIO"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. Kimera-VIO</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>MIT's open real-time visual-inertial odometry and mapping system, running tightly coupled VIO, loop closure and 3D mesh reconstruction on CPU.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Tightly coupled IMU plus stereo/monocular VIO front end with a GTSAM iSAM2 factor-graph back end, running in real time on CPU; built-in loop closure, pose-graph optimisation and a Kimera-Multi multi-robot mapping interface; an OpenGL pipeline generates semantic 3D meshes (Kimera-Semantics) that can be exported as dense meshes; the highly modular design supports EuRoC/KITTI dataset evaluation and ROS 1/ROS 2 nodes.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software: a hardware-synchronised IMU and stereo camera (RealSense D435i class) plus an Intel NUC or i7-class computer; an optional mobile platform allows field testing, and the modular design makes swapping camera and IMU models easy.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/mit-spark/kimera-vio">kimera-vio</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-slam-toolbox"></a>
+
+<p align="center">
+  <img src="datasets-img/slam-toolbox.jpg"
+       alt="SLAM Toolbox"
+       height="300">
+</p>
+
+<h3 align="center"><strong>04. SLAM Toolbox</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A 2D LiDAR SLAM toolbox for ROS 1/ROS 2 that uses graph optimisation for lifelong mapping and localisation in large maps.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Karto-based graph-optimisation SLAM with online mapping, offline mapping and localisation-only modes; lifelong mapping incrementally updates nodes and constraints on an existing map, avoiding large-scene drift and repeated mapping; scan matching with a Ceres pose-graph optimisation back end and tunable parameters; serialised map storage and multi-robot map merging interfaces fit seamlessly into the Nav2 ecosystem.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software: a 2D LiDAR (RPLIDAR/YDLIDAR class), a wheeled base with odometry, and an x86 host or Raspberry-Pi-class board running ROS 2.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/stevemacenski/slam_toolbox">slam_toolbox</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-fast-livo2"></a>
 
 <p align="center">
@@ -1102,7 +1623,7 @@ related sensor resources.
        height="300">
 </p>
 
-<h3 align="center"><strong>01. FAST-LIVO2</strong></h3>
+<h3 align="center"><strong>05. FAST-LIVO2</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1135,7 +1656,7 @@ Related resources: <a href="https://arxiv.org/abs/2408.14035">项目主页</a>
        height="300">
 </p>
 
-<h3 align="center"><strong>02. FAST_LIO</strong></h3>
+<h3 align="center"><strong>06. FAST_LIO</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1168,7 +1689,7 @@ Related resources: <a href="https://github.com/hku-mars/LiDAR_IMU_Init">外参�
        height="300">
 </p>
 
-<h3 align="center"><strong>03. LIO-SAM</strong></h3>
+<h3 align="center"><strong>07. LIO-SAM</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1201,7 +1722,7 @@ Related resources: <a href="https://github.com/TixiaoShan/LIO-SAM">作者说明�
        height="300">
 </p>
 
-<h3 align="center"><strong>04. R3LIVE</strong></h3>
+<h3 align="center"><strong>08. R3LIVE</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1232,7 +1753,7 @@ Related resources: <a href="https://github.com/TixiaoShan/LIO-SAM">作者说明�
        height="300">
 </p>
 
-<h3 align="center"><strong>05. VINS-Fusion</strong></h3>
+<h3 align="center"><strong>09. VINS-Fusion</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1263,7 +1784,7 @@ Related resources: <a href="https://github.com/TixiaoShan/LIO-SAM">作者说明�
        height="300">
 </p>
 
-<h3 align="center"><strong>06. VINS-Mono</strong></h3>
+<h3 align="center"><strong>10. VINS-Mono</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1294,7 +1815,7 @@ Related resources: <a href="https://github.com/TixiaoShan/LIO-SAM">作者说明�
        height="300">
 </p>
 
-<h3 align="center"><strong>07. 宇树科技 4D LiDAR SLAM</strong></h3>
+<h3 align="center"><strong>11. 宇树科技 4D LiDAR SLAM</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1325,7 +1846,7 @@ Related resources: <a href="https://github.com/TixiaoShan/LIO-SAM">作者说明�
        height="300">
 </p>
 
-<h3 align="center"><strong>08. 视觉 SLAM 十四讲</strong></h3>
+<h3 align="center"><strong>12. 视觉 SLAM 十四讲</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1356,9 +1877,71 @@ Related resources: <a href="https://book.douban.com/subject/27028215/">豆瓣书
 #### Grasping & Manipulation
 
 
+<a id="project-libero"></a>
+
+<p align="center">
+  <img src="datasets-img/libero.jpg"
+       alt="LIBERO"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. LIBERO</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A knowledge-transfer benchmark for lifelong robot learning with 130 desktop manipulation tasks across four suites and human demonstrations — a common evaluation environment for VLA and imitation-learning papers.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Four clearly scoped suites: LIBERO-Spatial tests spatial relations, LIBERO-Object tests object recognition, LIBERO-Goal tests goal rephrasing and LIBERO-100 tests entangled knowledge transfer; LIBERO-100 is further split into LIBERO-90 for pre-training and LIBERO-10 for downstream lifelong evaluation; every task ships with high-quality human teleoperation demonstrations, plus sequential fine-tuning and multitask baselines; the mature ecosystem makes LIBERO success rates a de-facto comparable metric for open VLAs.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software: Linux/Ubuntu 20.04+ with Python 3.8/3.10, MuJoCo, robosuite and PyTorch; fine-tuning is best on an RTX 4090-class GPU with 32GB RAM, demonstration data needs tens of GB of storage, and CPU-only evaluation works but is slow.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/lifelong-robot-learning/libero">libero</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-serl"></a>
+
+<p align="center">
+  <img src="datasets-img/serl.jpg"
+       alt="SERL"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. SERL</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A software suite for sample-efficient real-robot reinforcement learning that trains fine manipulation policies such as peg insertion and PCB assembly on a Franka arm with few online interactions.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>An asynchronous Actor-Learner architecture passes policy weights between the control side and the training side via agentlace, decoupling training from inference; built-in visual RL agents including DRQ, SAC and behaviour-cloning warm-up, plus a generic Gym wrapper for existing tasks; a franka_sim (MuJoCo) path lets you validate rewards and observations before moving to hardware; SpaceMouse-based human-in-the-loop intervention is supported — SERL is the direct predecessor of HIL-SERL.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>The simulation path needs no hardware; the real-robot path needs a Franka Panda or Research 3 arm with a Franka Hand gripper, wrist and third-person RGB cameras, a 3Dconnexion SpaceMouse and an NVIDIA-GPU industrial PC communicating with the Franka control cabinet over ROS 1, plus a calibration board and gripper pads.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/rail-berkeley/serl">serl</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-anygrasp"></a>
 
-<h3 align="center"><strong>01. AnyGrasp</strong></h3>
+<h3 align="center"><strong>03. AnyGrasp</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1391,7 +1974,7 @@ Related resources: <a href="https://graspnet.net/anygrasp.html">项目主页</a>
        height="300">
 </p>
 
-<h3 align="center"><strong>02. 小觅双目相机系列</strong></h3>
+<h3 align="center"><strong>04. 小觅双目相机系列</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1429,6 +2012,99 @@ platforms, and no-code robot development tools.
 #### Embodied Models
 
 
+<a id="project-kairos-world-model"></a>
+
+<p align="center">
+  <img src="datasets-img/kairos-world-model.jpg"
+       alt="Kairos World Model"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. Kairos World Model</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>An embodied world model open-sourced by Daxiao Robotics that learns environment dynamics and predicts future observations and action outcomes for policy evaluation and data synthesis.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>A video-generation backbone builds the world model and predicts future frames for a given action sequence; imaginary rollouts inside the model provide synthetic trajectories for downstream policies; multi-view camera input is supported with geometric consistency across views; training scripts, inference interfaces and evaluation pipelines are provided and can connect to mainstream embodied datasets.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software: training needs a multi-GPU NVIDIA A100/H100 server with large storage, while inference runs on a single RTX 4090 24GB; real-robot evaluation requires an arm platform and multi-camera rig.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/daxiaorobotics/kairos">kairos</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-opendm"></a>
+
+<p align="center">
+  <img src="datasets-img/opendm.jpg"
+       alt="OpenDM"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. OpenDM</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>An open-world foundation model for general embodied intelligence that combines multi-source robot data with open-vocabulary semantics to improve cross-object, cross-scene generalisation.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Positioned as a foundation model rather than a single-task policy, trained on mixed multi-robot and multi-scene data to cover the open-world distribution; vision and language share a modality input while actions are output asynchronously, so natural-language instructions can directly specify target objects and manipulation modes; open-vocabulary semantics and action generation are co-trained, letting new objects be attempted from language descriptions without new demonstrations; model weights and inference interfaces are provided and share data and training pipelines with the sibling Dexbotic toolkit.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software: the real-robot side needs a 6–7 DoF single or dual arm (with two- or three-finger grippers), a wrist RGB camera and a fixed RGB-D camera; inference needs a 24GB+ VRAM workstation or a 40GB+ server for larger models, and onboard deployment needs a 32–64GB edge module.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/dexmal/opendm">opendm</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-isaac-gr00t"></a>
+
+<p align="center">
+  <img src="datasets-img/isaac-gr00t.jpg"
+       alt="NVIDIA Isaac GR00T"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. NVIDIA Isaac GR00T</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>NVIDIA's general-purpose robot foundation model family, built on a vision-language-action dual-system architecture and fine-tunable to different robot bodies with limited data.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>A dual-system design: a vision-language backbone performs slow deliberate planning while an action expert outputs joint-level action chunks; a unified action space across embodiments lets one model serve humanoids, arms and mobile platforms; training can mix egocentric human video, simulation trajectories and teleoperation data; data-format specifications, post-training fine-tuning scripts and deployment inference templates are provided.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software: training needs a multi-GPU H100/A100 or multi-RTX-4090 workstation, while deployment runs on a single RTX 4090 24GB or Jetson Orin-class edge unit; the real-robot side requires a 6–7 DoF arm or a humanoid platform.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/nvidia/isaac-gr00t">isaac-gr00t</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-gr-1"></a>
 
 <p align="center">
@@ -1437,7 +2113,7 @@ platforms, and no-code robot development tools.
        height="300">
 </p>
 
-<h3 align="center"><strong>01. GR-1（ByteDance Model）</strong></h3>
+<h3 align="center"><strong>04. GR-1（ByteDance Model）</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1468,6 +2144,68 @@ Related resources: <a href="https://gr1-manipulation.github.io/">项目主页</a
 #### Platforms & Toolchains
 
 
+<a id="project-mcap"></a>
+
+<p align="center">
+  <img src="datasets-img/mcap.jpg"
+       alt="MCAP"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. MCAP</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>Foxglove's open-source robot log container format and read/write libraries — serialization-agnostic, streamable and indexed — solving unified archiving of multi-sensor, multi-topic logs.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Format and serialization are decoupled, so each message can use protobuf, JSON, ROS msg or FlatBuffers encoding and be indexed independently; streaming writes avoid re-compression or reordering, keeping files readable after power loss or crashes and suiting long captures; official libraries exist for C++, Go, Python, TypeScript, Swift and Rust plus a CLI for inspect, merge and split, and the format is registered as the IANA media type application/vnd.mcap; the specification and Kaitai struct descriptions are public for third-party parsers.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software on Linux/macOS/Windows, installed via pip install mcap or a package manager for the CLI; the writer usually runs on the robot's industrial PC, and an SSD is recommended for high-bitrate camera and LiDAR data.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/foxglove/mcap">mcap</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-rerun"></a>
+
+<p align="center">
+  <img src="datasets-img/rerun.jpg"
+       alt="Rerun"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. Rerun</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A Rust-implemented multimodal robotics data visualisation and query SDK that time-aligns images, point clouds, joint states and policy outputs for rendering.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>A time-travel in-memory database restores the complete scene state at any moment when scrubbing the timeline; multi-rate data is aligned automatically so joint commands, camera and LiDAR streams can be compared side by side without manual interpolation; the same data can be visualised or queried via dataframe/SQL and fed straight into training pipelines; MCAP, rrd and LeRobot formats are natively supported, SDKs cover Python, Rust and C++, and the Rust core with Arrow columnar storage keeps overhead low.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software: pip install rerun-sdk includes the Viewer, or cargo install rerun-cli; Linux/macOS/Windows are supported, ideally on a desktop with a discrete GPU and 32GB+ RAM; data can come from simulation logs or real robot recordings in ROS, LeRobot or MCAP.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/rerun-io/rerun">rerun</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-viam"></a>
 
 <p align="center">
@@ -1476,7 +2214,7 @@ Related resources: <a href="https://gr1-manipulation.github.io/">项目主页</a
        height="300">
 </p>
 
-<h3 align="center"><strong>01. Viam</strong></h3>
+<h3 align="center"><strong>03. Viam</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1509,7 +2247,7 @@ Related resources: <a href="https://www.viam.com/">官网</a>
        height="300">
 </p>
 
-<h3 align="center"><strong>02. 京东 JoyInside</strong></h3>
+<h3 align="center"><strong>04. 京东 JoyInside</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1534,7 +2272,7 @@ Related resources: <a href="https://www.viam.com/">官网</a>
 
 <a id="project-x-humanoid-cloud"></a>
 
-<h3 align="center"><strong>03. 北京人形机器人创新中心·慧思开物</strong></h3>
+<h3 align="center"><strong>05. 北京人形机器人创新中心·慧思开物</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1565,7 +2303,7 @@ Related resources: <a href="https://www.viam.com/">官网</a>
        height="300">
 </p>
 
-<h3 align="center"><strong>04. 智元灵创平台 LinkCraft</strong></h3>
+<h3 align="center"><strong>06. 智元灵创平台 LinkCraft</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1596,7 +2334,7 @@ Related resources: <a href="https://www.viam.com/">官网</a>
        height="300">
 </p>
 
-<h3 align="center"><strong>05. 网易灵动·灵掘</strong></h3>
+<h3 align="center"><strong>07. 网易灵动·灵掘</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1627,7 +2365,7 @@ Related resources: <a href="https://www.viam.com/">官网</a>
        height="300">
 </p>
 
-<h3 align="center"><strong>06. 腾讯 Tairos（钛螺丝）</strong></h3>
+<h3 align="center"><strong>08. 腾讯 Tairos（钛螺丝）</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1665,6 +2403,99 @@ teleoperation systems, and robotics tutorials.
 #### Learning & Training Frameworks
 
 
+<a id="project-robot-lab"></a>
+
+<p align="center">
+  <img src="datasets-img/robot-lab.jpg"
+       alt="robot_lab"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. robot_lab</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A reinforcement-learning extension library built on Isaac Lab that packages tasks and assets for quadrupeds, humanoids and wheeled platforms, aimed at legged-RL beginners and teaching.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>A large set of ready task configs covers AnyMal D, Unitree Go2/B2/A1 quadrupeds and several other platforms, switching robots with a one-line config change; template classes for observations, rewards and terminations sit on top of Isaac Lab so a new task only requires overriding a few functions; rsl_rl and skrl training back ends are supported for algorithmic comparison on the same task; examples span the full chain from training to ONNX export, Sim2Sim (MuJoCo) and Sim2Real.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software: the training machine needs Ubuntu 22.04+, NVIDIA driver 535+ and an RTX-class GPU (Isaac Sim recommends 12GB+ VRAM and CUDA 12.x); real-robot targets are Unitree Go2/G1-class machines with an onboard edge computer, while Sim2Sim validation needs no robot.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/fan-ziqi/robot_lab">robot_lab</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-walk-these-ways"></a>
+
+<p align="center">
+  <img src="datasets-img/walk-these-ways.jpg"
+       alt="walk-these-ways"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. walk-these-ways</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A Unitree Go1 sim-to-real starter kit that trains locomotion policies in parallel with Isaac Gym and deploys them directly to the real robot.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Large-scale parallel PPO in Isaac Gym samples thousands of environments on one GPU and trains a usable gait fairly quickly; domain randomisation covers friction, link masses, motor strength and external pushes, markedly improving sim-to-real transfer; the repo ships real-robot deployment scripts and a joystick interface so the policy network can run in real time on Go1's onboard compute; the paper and all configs are open, making it easy to tune rewards, PD gains and randomisation ranges step by step.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Training needs Ubuntu with an NVIDIA GPU (RTX 3090/4090 class) and 32GB RAM; the real-robot side needs a Unitree Go1, a remote controller and cabling, plus an Ubuntu laptop to run the deployment scripts.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/improbable-ai/walk-these-ways">walk-these-ways</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-pbhc"></a>
+
+<p align="center">
+  <img src="datasets-img/pbhc.jpg"
+       alt="PBHC"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. PBHC</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>The official implementation of the KungfuBot line, using physics-based humanoid whole-body control so a humanoid can reproduce Tai Chi, martial arts and other highly dynamic motions — aimed at researchers working on retargeting and policy training.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>A multi-stage motion pipeline unifies sources such as video, LAFAN and AMASS into SMPL format, then filters, corrects and retargets them to Unitree G1, with either the Mink or PHC retargeting path; a HumanoidVerse-based RL motion-imitation framework trains in IsaacGym and validates sim2sim in MuJoCo; motion-analysis tools (interpolation, trajectory analysis, visualisation) and sample motions help debug retargeting quality frame by frame; one motion set can batch-train several policies and compare success rates in MuJoCo one by one.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software: Isaac Gym Preview 4 + MuJoCo on Linux with an NVIDIA GPU; the target body is a Unitree G1 humanoid and motions can come from ordinary video or public mocap datasets; the repo ships no robot structure, electronics or BOM.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/telehuman/pbhc">pbhc</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-booster-gym"></a>
 
 <p align="center">
@@ -1673,7 +2504,7 @@ teleoperation systems, and robotics tutorials.
        height="300">
 </p>
 
-<h3 align="center"><strong>01. Booster Gym</strong></h3>
+<h3 align="center"><strong>04. Booster Gym</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1706,7 +2537,7 @@ Related resources: <a href="https://github.com/BoosterRobotics/booster_assets">B
        height="300">
 </p>
 
-<h3 align="center"><strong>02. Humanoid-Gym</strong></h3>
+<h3 align="center"><strong>05. Humanoid-Gym</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1739,7 +2570,7 @@ Related resources: <a href="https://sites.google.com/view/humanoid-gym/">项目�
        height="300">
 </p>
 
-<h3 align="center"><strong>03. OpenR1-Multimodal</strong></h3>
+<h3 align="center"><strong>06. OpenR1-Multimodal</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1772,7 +2603,7 @@ Related resources: <a href="https://huggingface.co/lmms-lab/Qwen2-VL-2B-GRPO-8k"
        height="300">
 </p>
 
-<h3 align="center"><strong>04. unitree_IL_lerobot</strong></h3>
+<h3 align="center"><strong>07. unitree_IL_lerobot</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1805,7 +2636,7 @@ Related resources: <a href="https://huggingface.co/unitreerobotics">宇树数据
        height="300">
 </p>
 
-<h3 align="center"><strong>05. unitree_rl_gym</strong></h3>
+<h3 align="center"><strong>08. unitree_rl_gym</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1830,7 +2661,7 @@ Related resources: <a href="https://huggingface.co/unitreerobotics">宇树数据
 
 <a id="project-unitree-rl-lab"></a>
 
-<h3 align="center"><strong>06. unitree_rl_lab</strong></h3>
+<h3 align="center"><strong>09. unitree_rl_lab</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1859,6 +2690,99 @@ Related resources: <a href="https://huggingface.co/unitreerobotics">宇树数据
 #### Data Collection & Teleoperation
 
 
+<a id="project-gello"></a>
+
+<p align="center">
+  <img src="datasets-img/gello.jpg"
+       alt="GELLO"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. GELLO</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A low-cost universal teleoperation interface that provides intuitive teaching for a range of follower arms.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Each arm needs only 6 Dynamixel servos and printed parts, costing far less than an industrial haptic master; Cartesian pose mapping lets an operator teach by simply moving the device, with official support for 7 robot types including Franka, UR5, AR4 and FR3; a Python SDK and ROS 2 interface output joint trajectories compatible with LeRobot data formats; the mechanism is print-and-screw assembly, taking half a day per unit for parallel data collection.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Six Dynamixel XM430-W350-class bus servos, a U2D2 serial adapter, a 12V supply, 3D-printed links and a handle, and M2.5 screws and bearings; the PETG-printed structure is light enough to hold and move with one hand.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/wuphilipp/gello_mechanical">gello_mechanical</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-koch-v1-1"></a>
+
+<p align="center">
+  <img src="datasets-img/koch-v1-1.jpg"
+       alt="Koch v1.1"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. Koch v1.1</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>One of the earlier low-cost leader-follower arm designs in the LeRobot ecosystem, well suited to getting started with and reproducing imitation learning.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Each leader/follower arm uses 6 Dynamixel XL330 bus servos for low material cost, making it a common LeRobot starter hardware; the servos are daisy-chained so a single USB board drives all joints with minimal wiring; official scripts cover the full loop of teleoperate, record, train (ACT and others) and eval with one command; compact printed parts keep it desktop-friendly, and the community has added wrist cameras and compliant grippers.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Six Dynamixel XL330-M077-T bus servos per arm (12 in total), a USB serial control board, a 5V supply, two USB cameras (wrist and overhead), PLA 3D-printed parts and a screw/bearing kit.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/jess-moss/koch-v1-1">koch-v1-1</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-human2humanoid"></a>
+
+<p align="center">
+  <img src="datasets-img/human2humanoid.jpg"
+       alt="human2humanoid"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. human2humanoid</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A real-time whole-body plus dual-dexterous-hand teleoperation system for humanoids that uses teacher-student distillation to obtain deployable policies (OmniH2O).</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Teacher-student distillation trains a privileged teacher policy on 913-dim whole-body teleoperation observations, then distils a student policy that relies only on VR-observable signals, with DAgger iterative correction; whole-body and dual dexterous hands are teleoperated together from a VR headset, RGB human-pose estimation (HybrIK) or sparse keypoints; a three-step retargeting flow maps AMASS motions to the H1 body — forward kinematics, SMPL body-shape fitting, gradient keypoint fitting; training builds on the legged_gym framework and 4096 parallel environments fit on a single 24GB GPU.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>A Unitree H1 EDU robot, a ZED mini stereo camera, a Jetson Orin NX 16GB onboard computer, two Inspire five-finger hands and wrist motors, with an Apple Vision Pro or similar headset for teleoperation; training needs an NVIDIA workstation and the AMASS dataset.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/lecar-lab/human2humanoid">human2humanoid</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-aloha2"></a>
 
 <p align="center">
@@ -1867,7 +2791,7 @@ Related resources: <a href="https://huggingface.co/unitreerobotics">宇树数据
        height="300">
 </p>
 
-<h3 align="center"><strong>01. ALOHA 2</strong></h3>
+<h3 align="center"><strong>04. ALOHA 2</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1900,7 +2824,7 @@ Related resources: <a href="https://arxiv.org/abs/2406.09246">论文（arXiv）<
        height="300">
 </p>
 
-<h3 align="center"><strong>02. DexCap</strong></h3>
+<h3 align="center"><strong>05. DexCap</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1931,7 +2855,7 @@ Related resources: <a href="https://arxiv.org/abs/2406.09246">论文（arXiv）<
        height="300">
 </p>
 
-<h3 align="center"><strong>03. Dobb-E</strong></h3>
+<h3 align="center"><strong>06. Dobb-E</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1962,7 +2886,7 @@ Related resources: <a href="https://arxiv.org/abs/2406.09246">论文（arXiv）<
        height="300">
 </p>
 
-<h3 align="center"><strong>04. 宇树科技 XR 遥操作</strong></h3>
+<h3 align="center"><strong>07. 宇树科技 XR 遥操作</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1995,6 +2919,37 @@ Related resources: <a href="https://arxiv.org/abs/2406.09246">论文（arXiv）<
 
 <!-- Retained for compatibility with existing links. -->
 
+<a id="project-ros-motion-planning"></a>
+
+<p align="center">
+  <img src="datasets-img/ros-motion-planning.jpg"
+       alt="ROS Motion Planning"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. ROS Motion Planning</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>Wraps over twenty global and local planners as ROS plugins with switchable Gazebo scenes, for AGV engineers choosing algorithms and classrooms comparing them.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Global planners span GBFS, Dijkstra, A*, JPS, D*, LPA*, D* Lite, Theta*, Hybrid A*, RRT, RRT*, Informed RRT*, RRT-Connect, Voronoi and evolutionary methods such as ACO, GA and PSO; local planners include PID, LQR, DWA, APF, RPP, MPC and TEB, all exposed through the nav_core plugin interface so swapping XML changes the algorithm; each algorithm ships its own Gazebo world and RViz config for direct comparison of path length, smoothness and runtime on the same map; a Docker image and real-robot integration notes let tuned simulated plugins move unchanged onto differential-drive or Ackermann bases.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software: Ubuntu 20.04 with ROS Noetic (Desktop-Full) and related dependencies, or the official Docker image; the real-robot stage needs a differential-drive or Ackermann base with encoders and IMU, a 2D LiDAR, and an i5-class industrial PC or Raspberry Pi 4.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/ai-winter/ros_motion_planning">ros_motion_planning</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-learn-arduino"></a>
 
 <p align="center">
@@ -2003,7 +2958,7 @@ Related resources: <a href="https://arxiv.org/abs/2406.09246">论文（arXiv）<
        height="300">
 </p>
 
-<h3 align="center"><strong>01. Learn Arduino</strong></h3>
+<h3 align="center"><strong>02. Learn Arduino</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -2036,7 +2991,7 @@ Related resources: designed by <a href="https://x.com/DilumSanjaya">Dilum Sanjay
        height="300">
 </p>
 
-<h3 align="center"><strong>02. RoboWiki</strong></h3>
+<h3 align="center"><strong>03. RoboWiki</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -2063,7 +3018,7 @@ Related resources: <a href="https://space.bilibili.com/493264461">Initiator Bili
 
 <a id="project-unitree-guide"></a>
 
-<h3 align="center"><strong>03. 宇树科技机器人控制教程</strong></h3>
+<h3 align="center"><strong>04. 宇树科技机器人控制教程</strong></h3>
 
 <table width="100%">
   <tbody>

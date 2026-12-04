@@ -24,10 +24,12 @@
 </p>
 
 <p align="center">
-  ──────────　🆕 <b>2026-11-13 更新</b>　──────────<br>
-  <a href="topics/07-open-source-projects.md"><b>机器人系统与开源硬件</b></a>　新增 5 个项目<br>
-  🧍 人形：<a href="topics/07-open-source-projects.md#project-bambot">Bambot</a>（SO-100 加 LeKiwi 拼装，约 300 美元）、<a href="topics/07-open-source-projects.md#project-microban">Microban</a>（30 厘米全 3D 打印，19 个 Dynamixel）、<a href="topics/07-open-source-projects.md#project-otto-diy">Otto DIY</a>（四个舵机入门）<br>
-  🤖 移动双臂：<a href="topics/07-open-source-projects.md#project-xlerobot">XLeRobot</a>（约 660 美元，4 小时装完）　🔌 桌面：<a href="topics/07-open-source-projects.md#project-reachy-mini">Reachy Mini</a>（应用商店直接接大模型）
+  ──────────　🆕 <b>2026-12-04 更新</b>　──────────<br>
+  <a href="topics/07-open-source-projects.md"><b>机器人系统与开源硬件</b></a>　新增 30 个项目<br>
+  🧍 人形：<a href="topics/07-open-source-projects.md#project-poppy-humanoid">Poppy Humanoid</a>（25 自由度经典教育人形）、<a href="topics/07-open-source-projects.md#project-zeroth-bot">Zeroth-01 Bot</a>（3D 打印 + 强化学习 Sim2Real）、<a href="topics/07-open-source-projects.md#project-hopejr">HOPEJr</a>（全尺寸 DIY 人形 + 灵巧手）<br>
+  🐕 四足与机械臂：<a href="topics/07-open-source-projects.md#project-stanford-pupper">Stanford Pupper</a>、<a href="topics/07-open-source-projects.md#project-stanford-doggo">Stanford Doggo</a>、<a href="topics/07-open-source-projects.md#project-d1-quadruped">D1 四足</a>、<a href="topics/07-open-source-projects.md#project-so-101">SO-101</a>、<a href="topics/07-open-source-projects.md#project-openarm">OpenArm</a>、<a href="topics/07-open-source-projects.md#project-parol6">PAROL6</a> 等<br>
+  👁️ 感知、模型与工具链：<a href="topics/07-open-source-projects.md#project-pyslam">pySLAM</a>、<a href="topics/07-open-source-projects.md#project-monogs">MonoGS</a>、<a href="topics/07-open-source-projects.md#project-kimera-vio">Kimera-VIO</a>、<a href="topics/07-open-source-projects.md#project-isaac-gr00t">NVIDIA Isaac GR00T</a>、<a href="topics/07-open-source-projects.md#project-rerun">Rerun</a> 等<br>
+  🎮 数据、训练与教程：<a href="topics/07-open-source-projects.md#project-libero">LIBERO</a>、<a href="topics/07-open-source-projects.md#project-serl">SERL</a>、<a href="topics/07-open-source-projects.md#project-gello">GELLO</a>、<a href="topics/07-open-source-projects.md#project-human2humanoid">human2humanoid</a>、<a href="topics/07-open-source-projects.md#project-ros-motion-planning">ROS 运动规划算法集</a> 等
 </p>
 
 
