@@ -10,11 +10,36 @@
 
 **🆕 本期新增（点项目名直达项目详情）**
 
-  - 🤖 [XLeRobot](#project-xlerobot) — LeRobot 生态的双臂移动家用机，基础版约 660 美元，4 小时装完
-  - 🔌 [Reachy Mini](#project-reachy-mini) — Pollen 与 Hugging Face 的桌面机器人，应用商店直接接大模型
-  - 🧍 [Bambot](#project-bambot) — SO-100 加 LeKiwi 拼出来的人形，硬件约 300 美元
-  - 🧍 [Microban](#project-microban) — 波尔多大学的 30 厘米人形，19 个 Dynamixel 全 3D 打印
-  - 🧍 [Otto DIY](#project-otto-diy) — 四个舵机就能入门的人形，几十美元从零做一台
+  - 🧍 [Poppy Humanoid](#project-poppy-humanoid) — 25 自由度的经典 3D 打印人形，欧洲创客教育标杆
+  - 🧍 [Zeroth-01 Bot](#project-zeroth-bot) — 3D 打印人形平台，硬件、SDK、MuJoCo 与强化学习 Sim2Real 全链路
+  - 🧍 [HOPEJr](#project-hopejr) — 全尺寸 DIY 人形，配套灵巧手、LeRobot 集成与外骨骼遥操作
+  - 🐕 [Stanford Pupper](#project-stanford-pupper) — 斯坦福经典低成本四足，配完整视频课程与步态库
+  - 🐕 [Stanford Doggo](#project-stanford-doggo) — 能跳跃与腾空的高动态四足，公开机加工图纸与自制 PCB
+  - 🐕 [D1 四足机器人](#project-d1-quadruped) — 开源研究四足的硬件与生态枢纽，串起数据生成、训练与部署
+  - 🦾 [SO-101](#project-so-101) — LeRobot 生态最热的低成本主从机械臂，六个舵机跑通数据闭环
+  - 🦾 [OpenArm](#project-openarm) — 7 自由度开放人形机械臂，附 ROS 2、MuJoCo、Isaac Lab 与遥操作教程
+  - 🦾 [PAROL6](#project-parol6) — 3D 打印桌面 6 轴臂，工业级软件体验，0.1 mm 重复精度
+  - 🚗 [JPL 开源火星车](#project-jpl-open-source-rover) — NASA JPL 六轮火星车复刻，摇臂-转向架悬挂与阿克曼转向
+  - 🚗 [OpenBot](#project-openbot) — 用 Android 手机当大脑的超低成本移动机器人
+  - 🚗 [微型轮腿机器人 Micro-Wheeled_leg-Robot](#project-micro-wheeled-leg-robot) — 全球最小的桌面双轮腿机器人，欠驱动平衡与跳跃
+  - 👁️ [pySLAM](#project-pyslam) — Python/C++ 视觉 SLAM 框架，单目双目 RGB-D 统一管线
+  - 👁️ [MonoGS](#project-monogs) — 高斯泼溅 SLAM，CVPR 2024 Highlight，照片级重建
+  - 👁️ [Kimera-VIO](#project-kimera-vio) — MIT 实时视觉惯性里程计，CPU 上跑 VIO、回环与语义网格
+  - 👁️ [SLAM Toolbox](#project-slam-toolbox) — ROS 2 下的 2D 激光 SLAM，终身建图与大规模定位
+  - 👁️ [LIBERO](#project-libero) — 终身操作学习基准，130 个任务与统一评测口径
+  - 👁️ [SERL](#project-serl) — 真机样本高效强化学习套件，在 Franka 上练精细插装
+  - 🧠 [Kairos 世界模型](#project-kairos-world-model) — 具身世界模型，预测动作后果并做想象式 rollout
+  - 🧠 [OpenDM](#project-opendm) — 开放世界具身基础模型，开放词表语义与动作共训
+  - 🧠 [NVIDIA Isaac GR00T](#project-isaac-gr00t) — NVIDIA 通用机器人基础模型，双系统架构适配多种本体
+  - 🧩 [MCAP](#project-mcap) — 序列化无关的机器人日志容器，流式写入且带索引
+  - 🧩 [Rerun](#project-rerun) — 多模态数据可视化与查询 SDK，时间轴对齐图像、点云与关节
+  - 🏋️ [robot_lab](#project-robot-lab) — 基于 Isaac Lab 的足式 RL 扩展库，任务与资产开箱可用
+  - 🏋️ [walk-these-ways](#project-walk-these-ways) — Unitree Go1 sim-to-real 起步套件，域随机化加并行 PPO
+  - 🏋️ [PBHC](#project-pbhc) — KungfuBot 官方实现，让 G1 复现太极与武术等动态动作
+  - 🎮 [GELLO](#project-gello) — 低成本通用遥操作主手，支持 7 种机械臂
+  - 🎮 [Koch v1.1](#project-koch-v1-1) — LeRobot 生态入门主从臂，12 个 Dynamixel 跑通模仿学习
+  - 🎮 [human2humanoid](#project-human2humanoid) — 人形全身加双灵巧手实时遥操作，教师-学生蒸馏出可部署策略
+  - 📚 [ROS 运动规划算法集](#project-ros-motion-planning) — 二十余种 ROS 规划算法插件与可视化对比环境
 
 
 **🤖 机器人项目（按首字母排序）**
@@ -57,6 +82,99 @@
 #### 人形机器人
 
 
+<a id="project-poppy-humanoid"></a>
+
+<p align="center">
+  <img src="datasets-img/poppy-humanoid.jpg"
+       alt="Poppy Humanoid"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. Poppy Humanoid</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>经典开源 3D 打印人形机器人，25 个自由度，长期用于机器人教育、人机交互与形态控制研究。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>全机 25 个自由度（双腿 12、双臂 8、躯干 3、头 2），结构件可整体 3D 打印；基于 DYNAMIXEL MX 系列总线舵机，配合 Pypot 库统一控制，配套 Poppy 图形化编程与 Jupyter Notebook 教程；支持 V-REP/Gazebo 仿真与 URDF 模型，可做运动学、动力学与形态控制实验；社区与教学资源丰富，是欧洲创客社区最成熟的开源人形平台之一。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>官方 BOM 列出 25 个 DYNAMIXEL MX 系列总线舵机（腰部大扭矩关节为 MX-64 级，其余为 MX-28 级）、USB2Dynamixel 或 USB2AX 适配器与 12V 电源；上位机可用树莓派 3/4，也可直接用 PC 连接；结构件以 PLA 3D 打印为主。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/poppy-project/poppy-humanoid">poppy-humanoid</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-zeroth-bot"></a>
+
+<p align="center">
+  <img src="datasets-img/zeroth-bot.jpg"
+       alt="Zeroth-01 Bot"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. Zeroth-01 Bot</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>3D 打印开源人形平台，覆盖硬件、SDK、MuJoCo 仿真与强化学习 Sim2Real 全链路。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>结构件全部 3D 打印，官方公开 BOM 与装配说明，整机成本可控；提供强化学习训练工程与 MuJoCo 仿真环境，打通训练、策略导出到真机部署的链路；自研 Python SDK 统一舵机、IMU 等传感器访问，便于二次开发；设计按学生与创客的能力分步拆解，适合作为第一台人形机器人机体。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>十余路 Feetech 总线舵机构成四肢与躯干关节，配总线舵机驱动板、树莓派级主控、IMU 与 3S 锂电池组；结构件 3D 打印，USB 摄像头可选；BOM 与装配教程随仓库公开。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/zeroth-robotics/zeroth-bot">zeroth-bot</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-hopejr"></a>
+
+<p align="center">
+  <img src="datasets-img/hopejr.jpg"
+       alt="HOPEJr"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. HOPEJr</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>DIY 全尺寸开源人形项目，包含完整人形、灵巧手、LeRobot 集成与遥操作外骨骼。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>全尺寸人形，公开机械 CAD、3D 打印件与自绘 PCB，可按模块分阶段装配；配套 HOPE 灵巧手与腕部机构，可做灵巧操作与抓取实验；与 LeRobot 生态打通，支持 1:1 关节映射的外骨骼遥操作、数据录制与模仿学习训练；提供 MuJoCo 仿真与 URDF 模型，真机与仿真共用同一套控制接口。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>全尺寸人形结构件以 3D 打印为主，关节采用总线电机（新版改用 Robstride 02），配套自绘电机驱动与配电 PCB、IMU 与相机；官方按模块给出装配与接线说明，无需焊接即可完成电气连接。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/therobotstudio/hopejr">hopejr</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-agibot-x1"></a>
 
 <p align="center">
@@ -65,7 +183,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>01. AgiBot X1</strong></h3>
+<h3 align="center"><strong>04. AgiBot X1</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -99,7 +217,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>02. Berkeley Humanoid Lite V1</strong></h3>
+<h3 align="center"><strong>05. Berkeley Humanoid Lite V1</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -130,7 +248,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>03. EngineAI Humanoid</strong></h3>
+<h3 align="center"><strong>06. EngineAI Humanoid</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -157,7 +275,7 @@
 
 <a id="project-fourier-n1"></a>
 
-<h3 align="center"><strong>04. Fourier N1</strong></h3>
+<h3 align="center"><strong>07. Fourier N1</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -190,7 +308,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>05. K-Bot</strong></h3>
+<h3 align="center"><strong>08. K-Bot</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -223,7 +341,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>06. OpenLoong 青龙</strong></h3>
+<h3 align="center"><strong>09. OpenLoong 青龙</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -256,7 +374,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>07. PhoneBot</strong></h3>
+<h3 align="center"><strong>10. PhoneBot</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -290,7 +408,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>08. ToddlerBot 2.0</strong></h3>
+<h3 align="center"><strong>11. ToddlerBot 2.0</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -321,7 +439,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>09. Unitree Qmini</strong></h3>
+<h3 align="center"><strong>12. Unitree Qmini</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -353,7 +471,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>10. Bambot</strong></h3>
+<h3 align="center"><strong>13. Bambot</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -386,7 +504,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>11. Microban</strong></h3>
+<h3 align="center"><strong>14. Microban</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -419,7 +537,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>12. Otto DIY</strong></h3>
+<h3 align="center"><strong>15. Otto DIY</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -451,6 +569,99 @@
 #### 四足机器人
 
 
+<a id="project-stanford-pupper"></a>
+
+<p align="center">
+  <img src="datasets-img/stanford-pupper.jpg"
+       alt="Stanford Pupper"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. Stanford Pupper</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>斯坦福学生机器人俱乐部的开源四足系列（Pupper/Woofer），以低成本、完整课程和高可复现性著称。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>12 个高扭矩舵机构成 3 自由度单腿，可实现小跑、越障与跳跃；官方给出从 CAD 装配、走线、固件烧录到步态调参的分步视频课程；自带 Python 步态库与游戏手柄遥控，便于课堂演示与二次开发；结构以 3D 打印件加标准件为主，维修与替换成本低，适合反复拆装；仓库同时给出后续 Pupper v3（无刷电机 + 树莓派 5 + 强化学习步态）的资料入口。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>经典 Pupper 方案为 12 个舵机（3 自由度/腿）+ Raspberry Pi 主控 + PWM 舵机驱动板 + 3S 锂电池，机身与腿部结构 3D 打印，IMU 与相机可选；官方后续版本已转向无刷电机与树莓派 5，具体以仓库说明为准。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/stanfordroboticsclub/stanfordquadruped">stanfordquadruped</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-stanford-doggo"></a>
+
+<p align="center">
+  <img src="datasets-img/stanford-doggo.jpg"
+       alt="Stanford Doggo"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. Stanford Doggo</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>斯坦福开源高动态四足平台，以跳跃能力与力控架构闻名（仓库已停止维护，官方推荐转向 Pupper v3）。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>准直驱无刷电机加高扭矩密度关节，单腿推力足以完成跳跃与腾空动作；力控架构让四条腿同时做反馈控制，落地冲击由电机电流环吸收；公开机械加工图纸、自制电机驱动与主控 PCB 以及完整 BOM；附带步态、跳跃与 trot 控制器代码，可作为高动态运动控制的教学案例。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>12 个准直驱无刷电机 + 自研电机驱动板（DRV8323 级三相驱动 + STM32 主控，PCB 公开）+ 髋部位置传感器与可选足端力传感器 + 6S 锂电池；腿部连杆为碳纤维/铝加工件，需一定机加工能力。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/nate711/stanforddoggoproject">stanforddoggoproject</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-d1-quadruped"></a>
+
+<p align="center">
+  <img src="datasets-img/d1-quadruped.jpg"
+       alt="D1 四足机器人"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. D1 四足机器人</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>开源研究型四足 D1 的硬件资源与生态导航仓库：机械模型、加工图纸、BOM 与 BMS 全部开放，并串联数据生成、策略训练与实机部署三个软件仓库。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>12 自由度四足构型，机身采用铝合金机加工件与 3D 打印关节件，完整 STEP/STL 与腿部加工图纸公开；BOM、电池管理系统（BMS）PCB 与 STM32 固件一并开源，便于整机复现；软件拆成 D1_Legged_mpc_amp（动作数据生成）、D1_HIMLoco（策略训练）与 D1_rl_sar（部署）三个仓库，形成完整流水线；部署侧支持 MuJoCo 复核、Jetson Orin + USB-CANFD 实机运行与 ONNX 策略导入。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>12 个关节电机（BLDC + 低减速比减速箱）与 CAN 总线驱动器、Jetson Orin 级主控、IMU 与磁编码器、24V 锂电池组；躯干铝合金件与关节 3D 打印件按官方图纸加工，BMS 板需自行打样并烧录固件。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/navbothub/d1">d1</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-open-duck-mini"></a>
 
 
@@ -468,7 +679,7 @@
   </tr>
 </table>
 
-<h3 align="center"><strong>01. Open Duck Mini v2</strong></h3>
+<h3 align="center"><strong>04. Open Duck Mini v2</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -499,7 +710,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>02. OpenCat</strong></h3>
+<h3 align="center"><strong>05. OpenCat</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -532,7 +743,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>03. RIG-Puppy</strong></h3>
+<h3 align="center"><strong>06. RIG-Puppy</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -565,7 +776,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>04. XGO-Duck</strong></h3>
+<h3 align="center"><strong>07. XGO-Duck</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -598,7 +809,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>05. 宇树科技四足机器人 ROS</strong></h3>
+<h3 align="center"><strong>08. 宇树科技四足机器人 ROS</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -629,7 +840,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>06. 小米 CyberDog</strong></h3>
+<h3 align="center"><strong>09. 小米 CyberDog</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -660,6 +871,99 @@
 #### 机械臂与桌面机器人
 
 
+<a id="project-so-101"></a>
+
+<p align="center">
+  <img src="datasets-img/so-101.jpg"
+       alt="SO-101"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. SO-101</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>LeRobot 生态最流行的低成本主从机械臂之一，官方仓库同时维护 SO-100 与 SO-101 两代图纸、固件与教程。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>单臂仅 6 个 Feetech 总线舵机，3D 打印结构件加舵机直驱，无需谐波或行星减速器，装配门槛低；leader/follower 同构主从遥操作，USB 串口即可读取关节角并直接写入 LeRobotDataset 格式；LeRobot 官方提供遥操作、录制、训练（ACT 等）与评测全流程脚本；与 SO-100、LeKiwi 移动底盘等生态件可复用，社区教程、打印参数与标定脚本丰富。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>每臂 6 个 Feetech STS3215 总线舵机、1 块总线舵机控制板、5V 6A 电源与 USB-C 数据线；结构件为 PLA/PETG 3D 打印，配 M4 螺丝与轴承套件；主从两臂结构相同，可分别打印装配。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/therobotstudio/so-arm100">so-arm100</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-openarm"></a>
+
+<p align="center">
+  <img src="datasets-img/openarm.jpg"
+       alt="OpenArm"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. OpenArm</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>7 自由度开放人形机械臂平台，面向物理 AI 研究与接触丰富环境部署，覆盖双臂、ROS 2、MuJoCo、Isaac Lab 与遥操作数据采集。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>单臂 7 自由度、人尺度比例与高背驱性，强调人机交互安全性；官方提供 CAN 控制库（openarm_can）、ros2_control/MoveIt 包与 MuJoCo、Isaac Lab 仿真环境；配套 dora-rs 数据流教程，可用 KER 主臂、VR 或 WebXR 采集示教数据；CAD、BOM 与装配文档开放，支持按需选配夹爪与传感器，并提供统一背景与光照的 OpenArm Cell 评测环境。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>单臂 7 个准直驱关节电机，配 CAN 总线驱动与主控工控机；双臂系统另含 2 个平行夹爪、铝合金/碳纤维臂身与 48V 电源模块；机械与电气资料见官方硬件仓库与 docs.openarm.dev。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/enactic/openarm">openarm</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-parol6"></a>
+
+<p align="center">
+  <img src="datasets-img/parol6.jpg"
+       alt="PAROL6"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. PAROL6</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>高性能 3D 打印桌面 6 轴机械臂，从机械结构、控制软件到使用方式都按工业机械臂思路设计。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>6 轴串联结构，臂展约 408 mm、负载 0.5–1 kg、重复定位精度 0.1 mm，整机约 5.5 kg；关节采用步进电机加同步带减速，结构件 PETG/ASA 3D 打印；自研 PAROL Commander 软件接近工业示教器，支持关节/笛卡尔编程、队列执行与 URDF；提供 Python API、ROS 2/MoveIt 与多种夹爪接口，官方维护 BOM、STL、打印参数与装配视频。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>6 个闭环步进电机与配套驱动器、定制控制板（基于 Teensy 4.1，含开源固件）、24V 电源；PETG/ASA 3D 打印结构件、同步带与滑轮、轴承与螺丝套件，末端可更换平行夹爪等执行器。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/source-robotics/parol6-desktop-robot-arm">parol6-desktop-robot-arm</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-dummy-robot"></a>
 
 <p align="center">
@@ -668,7 +972,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>01. Dummy-Robot</strong></h3>
+<h3 align="center"><strong>04. Dummy-Robot</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -701,7 +1005,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>02. ElectronBot 迷你桌面机器人</strong></h3>
+<h3 align="center"><strong>05. ElectronBot 迷你桌面机器人</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -734,7 +1038,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>03. RIG-Arm</strong></h3>
+<h3 align="center"><strong>06. RIG-Arm</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -767,7 +1071,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>04. RIG-Hover</strong></h3>
+<h3 align="center"><strong>07. RIG-Hover</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -800,7 +1104,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>05. vlm_arm</strong></h3>
+<h3 align="center"><strong>08. vlm_arm</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -833,7 +1137,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>06. 小楚君灵巧手</strong></h3>
+<h3 align="center"><strong>09. 小楚君灵巧手</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -865,7 +1169,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>07. Reachy Mini</strong></h3>
+<h3 align="center"><strong>10. Reachy Mini</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -895,6 +1199,99 @@
 #### 移动机器人
 
 
+<a id="project-jpl-open-source-rover"></a>
+
+<p align="center">
+  <img src="datasets-img/jpl-open-source-rover.jpg"
+       alt="JPL 开源火星车"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. JPL 开源火星车</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>NASA JPL 推出的可自制六轮火星车平台，采用摇臂-转向架（rocker-bogie）悬挂与六轮阿克曼转向，适合移动机器人、导航与机械结构学习。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>结构以市售标准件加 3D 打印件复刻，普通桌面打印机即可完成大部分零件；完整保留火星车的 rocker-bogie 悬挂与六轮阿克曼转向，可验证越障与悬挂几何；控制器与固件开源，可在 Rosmaster/自写状态机之间切换，对比不同越野控制策略；官方提供逐件装配教程、BOM 与常见踩坑清单，是成本可控的火星车类实物学习路径。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>整机约 10 个电机（6 轮驱动 + 4 轮转向），配 Arduino 主控与电机/舵机驱动板、12V 锂电池组；结构件为标准铝型材、3D 打印件与乐高式轴套，具体型号以官方 BOM 为准。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/nasa-jpl/open-source-rover">open-source-rover</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-openbot"></a>
+
+<p align="center">
+  <img src="datasets-img/openbot.jpg"
+       alt="OpenBot"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. OpenBot</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>用 Android 手机充当「大脑」的超低成本开源移动机器人，整车成本可压到 50 美元级别。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>手机承担算力与摄像头、陀螺仪、GPS 感知，完成视觉导航与人物跟随；提供 Arduino 固件、Android App 与 Python 训练脚本，覆盖遥操作、物体跟随、行人跟随与自主导航四种模式；配套 OpenBot 数据集与端到端神经网络训练流程，可直接复现；分 OpenBot 与 OpenBot-Lite 两档，后者用 PCB 替代 Arduino 进一步降低成本。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>Android 手机 1 台（作主控与相机）+ Arduino Nano 或官方 OpenBot PCB + 2 个带编码器 TT 电机与 L298N 驱动板 + 7.4V 锂电池组 + 3D 打印车身与手机支架；蓝牙模块与充电器可选。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/ob-f/openbot">openbot</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-micro-wheeled-leg-robot"></a>
+
+<p align="center">
+  <img src="datasets-img/micro-wheeled-leg-robot.jpg"
+       alt="微型轮腿机器人 Micro-Wheeled_leg-Robot"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. 微型轮腿机器人 Micro-Wheeled_leg-Robot</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>号称全球最小的桌面级双轮腿机器人，用两个轮子加两条可伸缩腿实现平衡、跳跃与稳定，面向教学与低成本平衡控制实验。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>欠驱动轮腿结构，通过腿部伸缩改变重心实现自平衡与跳跃；基于 LQR 与状态反馈的全向平衡控制器，可在桌面尺度稳定运行；ESP32 主控带 WebSocket 网页调试，可用手柄遥控并观察姿态曲线；全开源 3D 打印结构与 STEP/CAD 模型，硬件资料可完整复现。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>ESP32 主控板 + L6234 无刷驱动 + 2 个轮毂电机与 2 个关节电机（simpleFOC 驱动）+ MPU6050 IMU + 锂电池组；结构件 3D 打印，共 100 余件，官方提供 BOM 与装配教程。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/mushibo/micro-wheeled_leg-robot">micro-wheeled_leg-robot</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-minirover"></a>
 
 <p align="center">
@@ -903,7 +1300,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>01. MiniRover 火星车</strong></h3>
+<h3 align="center"><strong>04. MiniRover 火星车</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -936,7 +1333,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>02. ONE-Robot 独轮机器人</strong></h3>
+<h3 align="center"><strong>05. ONE-Robot 独轮机器人</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -968,7 +1365,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>03. XLeRobot</strong></h3>
+<h3 align="center"><strong>06. XLeRobot</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1011,6 +1408,130 @@
 #### SLAM 与感知
 
 
+<a id="project-pyslam"></a>
+
+<p align="center">
+  <img src="datasets-img/pyslam.jpg"
+       alt="pySLAM"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. pySLAM</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>Python/C++ 混合的视觉 SLAM 框架，统一管线支持单目、双目与 RGB-D，集成十余种特征与回环方法。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>前端可选 SIFT、ORB、SuperPoint、D2Net 等十余种局部特征，并可组合不同全局描述子做回环检测；统一 VO/SLAM 管线包含局部建图、回环优化、稠密点云重建与基于深度估计的稠密建图；已接入 PyTorch 学习模块，可跑深度估计、实例分割与 Gaussian Splatting 重建；自带三维可视化与数据集回放，不依赖 ROS 也能离线跑 TUM、KITTI、EuRoC。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件，Ubuntu 20.04/22.04 + Python 3.8+，依赖 OpenCV、g2o、Pangolin、Eigen 与可选 PyTorch/CUDA；真机采集可用 RealSense D435i 级深度相机或双目 USB 相机，加一台带 USB3 的笔记本即可手持采集。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/luigifreda/pyslam">pyslam</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-monogs"></a>
+
+<p align="center">
+  <img src="datasets-img/monogs.jpg"
+       alt="MonoGS"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. MonoGS</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>高斯泼溅 SLAM，用三维高斯表示场景并同时优化相机位姿与地图，直接产出照片级重建（CVPR 2024 Highlight）。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>地图表示改为各向异性 3D 高斯，跟踪与建图同时优化高斯几何与相机位姿；一套代码覆盖单目、双目、RGB-D 三种输入，并支持跟踪与建图分离的 SLAM 范式；建图联合优化高斯基元、位姿与曝光补偿，支持回环与在线可视化；配套 Replica、TUM、EuRoC 等数据配置与评测脚本。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件，Ubuntu 20.04+、PyTorch + CUDA 与 diff-gaussian-rasterization 可微渲染器，需 NVIDIA GPU；真机采集用 RGB-D 相机或双目相机，配带 USB3 的笔记本或边缘设备。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/muskie82/monogs">monogs</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-kimera-vio"></a>
+
+<p align="center">
+  <img src="datasets-img/kimera-vio.jpg"
+       alt="Kimera-VIO"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. Kimera-VIO</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>MIT 开源的实时视觉惯性里程计与建图系统，在 CPU 上跑紧耦合 VIO、回环与三维网格重建。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>紧耦合 IMU 与双目/单目 VIO 前端，GTSAM iSAM2 因子图后端，可在 CPU 上实时运行；内置回环检测、位姿图优化与 Kimera-Multi 多机协同建图接口；通过 OpenGL 管线生成语义三维网格（Kimera-Semantics），可导出稠密 mesh；高度模块化，支持 EuRoC、KITTI 等数据集评测与 ROS 1/ROS 2 节点。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件，需与相机硬同步的 IMU 与双目相机（如 RealSense D435i 级）+ Intel NUC 或 i7 级计算平台；可选配移动平台做实测，模块化设计便于替换相机与 IMU 型号。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/mit-spark/kimera-vio">kimera-vio</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-slam-toolbox"></a>
+
+<p align="center">
+  <img src="datasets-img/slam-toolbox.jpg"
+       alt="SLAM Toolbox"
+       height="300">
+</p>
+
+<h3 align="center"><strong>04. SLAM Toolbox</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>ROS 1/ROS 2 下的 2D 激光 SLAM 工具包，基于图优化实现终身建图与大规模地图定位。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>基于 Karto 的图优化 SLAM，支持在线建图、离线建图与纯定位三种模式；终身建图可在已有地图上增量更新节点与约束，避免大场景漂移与重复建图；支持扫描匹配与 Ceres 位姿图优化后端，参数可调；提供地图序列化存储与多机器人地图合并接口，与 Nav2 生态无缝衔接。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件，需 2D 激光雷达（RPLIDAR/YDLIDAR 级）、带里程计的轮式底盘，以及运行 ROS 2 的 x86 主机或树莓派级板卡。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/stevemacenski/slam_toolbox">slam_toolbox</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-fast-livo2"></a>
 
 <p align="center">
@@ -1019,7 +1540,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>01. FAST-LIVO2</strong></h3>
+<h3 align="center"><strong>05. FAST-LIVO2</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1052,7 +1573,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>02. FAST_LIO</strong></h3>
+<h3 align="center"><strong>06. FAST_LIO</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1085,7 +1606,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>03. LIO-SAM</strong></h3>
+<h3 align="center"><strong>07. LIO-SAM</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1118,7 +1639,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>04. R3LIVE</strong></h3>
+<h3 align="center"><strong>08. R3LIVE</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1149,7 +1670,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>05. VINS-Fusion</strong></h3>
+<h3 align="center"><strong>09. VINS-Fusion</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1180,7 +1701,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>06. VINS-Mono</strong></h3>
+<h3 align="center"><strong>10. VINS-Mono</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1211,7 +1732,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>07. 宇树科技 4D LiDAR SLAM</strong></h3>
+<h3 align="center"><strong>11. 宇树科技 4D LiDAR SLAM</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1242,7 +1763,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>08. 视觉 SLAM 十四讲</strong></h3>
+<h3 align="center"><strong>12. 视觉 SLAM 十四讲</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1273,9 +1794,71 @@
 #### 抓取与操作
 
 
+<a id="project-libero"></a>
+
+<p align="center">
+  <img src="datasets-img/libero.jpg"
+       alt="LIBERO"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. LIBERO</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>面向终身机器人学习的知识迁移基准，含 130 个桌面操作任务、四大任务套件与人类示教数据，是 VLA 与模仿学习论文常用评测环境。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>四大套件分工明确：LIBERO-Spatial 考空间关系、LIBERO-Object 考物体识别、LIBERO-Goal 考目标改写、LIBERO-100 考纠缠知识迁移；LIBERO-100 再拆为 LIBERO-90 预训练与 LIBERO-10 下游终身评测；每个任务提供高质量人类遥操作演示，并内置顺序微调与多任务学习基线；生态成熟，大量开源 VLA 直接以 LIBERO 成功率作为主指标，结果横向可比。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件，Linux/Ubuntu 20.04+ 与 Python 3.8/3.10，依赖 MuJoCo、robosuite 与 PyTorch；微调建议 RTX 4090 级显卡与 32GB 内存，演示数据需数十 GB 存储，纯 CPU 可评测但速度较慢。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/lifelong-robot-learning/libero">libero</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-serl"></a>
+
+<p align="center">
+  <img src="datasets-img/serl.jpg"
+       alt="SERL"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. SERL</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>面向真机样本高效强化学习的软件套件，在 Franka 机械臂上用少量在线交互训出插销对位、PCB 插装等精细操作策略。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>Actor-Learner 异步架构，通过 agentlace 在控制端与训练端传递策略权重，训练与推理解耦；内置 DRQ、SAC 与行为克隆预热等视觉强化学习智能体，另附通用 Gym 包装器可套在已有任务上；自带 franka_sim（MuJoCo）仿真路径，可先把奖励与观测验证好再切换到真机；支持 SpaceMouse 在线人类干预纠错，是 HIL-SERL 的直接前身。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>仿真路径零硬件；真机需 Franka Panda/Research 3 机械臂与 Franka Hand 夹爪、腕部与第三人称 RGB 相机、3Dconnexion SpaceMouse、带 NVIDIA 显卡的工控机（经 ROS 1 与 Franka 控制柜通信），另需标定板与夹爪指垫。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/rail-berkeley/serl">serl</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-anygrasp"></a>
 
-<h3 align="center"><strong>01. AnyGrasp</strong></h3>
+<h3 align="center"><strong>03. AnyGrasp</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1308,7 +1891,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>02. 小觅双目相机系列</strong></h3>
+<h3 align="center"><strong>04. 小觅双目相机系列</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1346,6 +1929,99 @@
 #### 具身模型
 
 
+<a id="project-kairos-world-model"></a>
+
+<p align="center">
+  <img src="datasets-img/kairos-world-model.jpg"
+       alt="Kairos 世界模型"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. Kairos 世界模型</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>大晓机器人开源的具身世界模型，学习环境动力学并预测未来观测与动作后果，可用于策略评估与数据合成。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>以视频生成骨干构建世界模型，预测给定动作序列下的未来画面；支持在模型内进行想象式 rollout，为下游策略提供合成轨迹；支持多视角相机输入，并保持视角之间的几何一致性；提供训练脚本、推理接口与评估流程，可对接主流具身数据集。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件；训练需多卡 NVIDIA A100/H100 服务器与大容量存储，推理可用单卡 RTX 4090 24GB；实机评测需机械臂平台与多目相机。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/daxiaorobotics/kairos">kairos</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-opendm"></a>
+
+<p align="center">
+  <img src="datasets-img/opendm.jpg"
+       alt="OpenDM"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. OpenDM</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>面向通用具身智能的开源开放世界基础模型，把多源机器人数据与开放词表语义结合，提升跨物体、跨场景泛化。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>定位为基础模型而非单一任务策略，训练时混入多机器人、多场景数据以覆盖开放世界分布；视觉与语言同模态输入、动作异步输出，支持用自然语言直接指定目标物体与操作方式；开放词表语义与动作生成共训，新物体只靠语言描述即可尝试操作，不必重新采集示教；提供模型权重与推理接口，可与同厂 Dexbotic 工具链共用数据与训练管线。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件；真机侧需 6–7 自由度单臂或双臂平台（配二指或三指夹爪）、腕部 RGB 相机与固定视角 RGB-D 相机；推理需 24GB 以上显存工作站，更大模型需 40GB 以上服务器，机载部署另配 32–64GB 内存的边缘计算模块。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/dexmal/opendm">opendm</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-isaac-gr00t"></a>
+
+<p align="center">
+  <img src="datasets-img/isaac-gr00t.jpg"
+       alt="NVIDIA Isaac GR00T"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. NVIDIA Isaac GR00T</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>NVIDIA 推出的通用机器人基础模型系列，采用视觉-语言-动作双系统架构，可用少量数据微调到不同机器人本体。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>双系统设计：视觉语言骨干做慢思考规划，动作专家输出关节级动作块；多本体统一动作空间，同一模型可适配人形、机械臂与移动平台；支持真人第一视角视频、仿真轨迹与遥操作数据混合训练；提供数据格式规范、后训练微调脚本与部署推理接口模板。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件；训练需多卡 H100/A100 或 RTX 4090 多卡工作站，部署推理可用单张 RTX 4090 24GB 或 Jetson Orin 级边缘单元；真机侧需 6–7 自由度机械臂或人形平台。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/nvidia/isaac-gr00t">isaac-gr00t</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-gr-1"></a>
 
 <p align="center">
@@ -1354,7 +2030,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>01. GR-1（ByteDance Model）</strong></h3>
+<h3 align="center"><strong>04. GR-1（ByteDance Model）</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1385,6 +2061,68 @@
 #### 平台与工具链
 
 
+<a id="project-mcap"></a>
+
+<p align="center">
+  <img src="datasets-img/mcap.jpg"
+       alt="MCAP"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. MCAP</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>Foxglove 开源的机器人日志容器格式与读写库，序列化无关、可流式写入并带索引，解决多传感器多话题日志统一归档问题。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>格式与序列化解耦，同一条消息可用 protobuf、JSON、ROS msg 或 FlatBuffers 等任意编码并分别索引；支持流式写入而不做二次压缩重排，断电或崩溃后文件仍可读，适合长时间采集；官方提供 C++、Go、Python、TypeScript、Swift、Rust 六种语言库与 CLI（查看、合并、切分），已注册 IANA 媒体类型 application/vnd.mcap；规格文档与 Kaitai 结构化描述公开，第三方可自行实现解析器。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件，Linux/macOS/Windows 主机即可，pip install mcap 或包管理器安装 CLI；写入端通常跑在机器人工控机上，建议配 SSD 承接高码率相机与 LiDAR 数据。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/foxglove/mcap">mcap</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-rerun"></a>
+
+<p align="center">
+  <img src="datasets-img/rerun.jpg"
+       alt="Rerun"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. Rerun</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>用 Rust 实现的多模态机器人数据可视化与查询 SDK，把图像、点云、关节与策略输出按时间轴对齐渲染。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>内置可回溯的时态内存数据库，时间轴任意拖动即可还原某一时刻的完整场景状态；多速率数据自动对齐，关节指令、相机与 LiDAR 可并排比对，不必手工插值；同一份数据既能可视化，也能用 dataframe 或 SQL 查询后直接喂进训练管线；原生支持 MCAP、rrd、LeRobot 等格式，SDK 覆盖 Python、Rust、C++，Rust 内核加 Arrow 列式存储开销低。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件，pip install rerun-sdk 即含 Viewer，也可 cargo install rerun-cli；Linux/macOS/Windows 均可，建议带独显的桌面机与 32GB 以上内存；数据源可为仿真日志或 ROS/LeRobot/MCAP 录制的真机数据。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/rerun-io/rerun">rerun</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-viam"></a>
 
 <p align="center">
@@ -1393,7 +2131,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>01. Viam</strong></h3>
+<h3 align="center"><strong>03. Viam</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1426,7 +2164,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>02. 京东 JoyInside</strong></h3>
+<h3 align="center"><strong>04. 京东 JoyInside</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1451,7 +2189,7 @@
 
 <a id="project-x-humanoid-cloud"></a>
 
-<h3 align="center"><strong>03. 北京人形机器人创新中心·慧思开物</strong></h3>
+<h3 align="center"><strong>05. 北京人形机器人创新中心·慧思开物</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1482,7 +2220,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>04. 智元灵创平台 LinkCraft</strong></h3>
+<h3 align="center"><strong>06. 智元灵创平台 LinkCraft</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1513,7 +2251,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>05. 网易灵动·灵掘</strong></h3>
+<h3 align="center"><strong>07. 网易灵动·灵掘</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1544,7 +2282,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>06. 腾讯 Tairos（钛螺丝）</strong></h3>
+<h3 align="center"><strong>08. 腾讯 Tairos（钛螺丝）</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1582,6 +2320,99 @@
 #### 学习与训练框架
 
 
+<a id="project-robot-lab"></a>
+
+<p align="center">
+  <img src="datasets-img/robot-lab.jpg"
+       alt="robot_lab"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. robot_lab</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>基于 Isaac Lab 的强化学习扩展库，把四足、人形与轮式平台的任务与资产打包成现成任务集，面向足式强化学习入门与教学。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>预置大量任务配置，覆盖 AnyMal D、Unitree Go2/B2/A1 等四足与多个平台，改一行配置即可切换机器人；在 Isaac Lab 之上封装观测、奖励与终止条件的模板类，定义新任务只需重写几个函数；直接对接 rsl_rl 与 skrl 两类训练后端，同一任务可对比不同算法；提供训练、导出 ONNX、Sim2Sim（MuJoCo）与 Sim2Real 的完整链路示例。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件；训练机需 Ubuntu 22.04+、NVIDIA 驱动 535 以上与 RTX 级显卡（Isaac Sim 建议 12GB 以上显存、CUDA 12.x）；真机部署目标为 Unitree Go2/G1 等整机，机载侧配边缘计算模块；Sim2Sim 验证无需机器人。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/fan-ziqi/robot_lab">robot_lab</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-walk-these-ways"></a>
+
+<p align="center">
+  <img src="datasets-img/walk-these-ways.jpg"
+       alt="walk-these-ways"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. walk-these-ways</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>Unitree Go1 四足 sim-to-real 起步套件，用 Isaac Gym 并行训练步态策略后直上真机。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>基于 Isaac Gym 的大规模并行 PPO，单卡数千环境同时采样，较快即可训出可用步态；域随机化覆盖摩擦、连杆质量、电机强度与外推力，显著提升从仿真迁移到真机的成功率；仓库自带真机部署脚本与遥控接口，策略网络可在 Go1 机载计算单元上实时推理；论文与配置全部开源，便于逐步调整 reward、PD 增益与随机化幅度。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>训练端为 Ubuntu + NVIDIA 显卡（RTX 3090/4090 级）、32GB 内存；真机端需 Unitree Go1 整机、遥控器与通信线缆，另配一台运行部署脚本的 Ubuntu 笔记本。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/improbable-ai/walk-these-ways">walk-these-ways</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-pbhc"></a>
+
+<p align="center">
+  <img src="datasets-img/pbhc.jpg"
+       alt="PBHC"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. PBHC</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>KungfuBot 系列官方实现，用物理驱动的人形全身控制让人形复现太极、武术等高动态动作，面向动作重定向与策略训练研究者。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>多阶段动作处理流水线，把视频、LAFAN、AMASS 等来源统一成 SMPL 格式，再滤波、修正并重定向到 Unitree G1，可选 Mink 或 PHC 两套重定向管线；基于 HumanoidVerse 的强化学习动作模仿框架，IsaacGym 训练、MuJoCo 做 sim2sim 验证；提供动作分析工具（插值、轨迹分析、可视化）与示例动作，方便逐帧排查重定向质量；同一动作集可批量训练多个策略，并在 MuJoCo 中逐条对比成功率。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件，运行环境为 Isaac Gym Preview 4 + MuJoCo，Linux + NVIDIA GPU；目标本体为 Unitree G1 人形整机，动作来源可用普通视频或公开动捕数据集；仓库不提供机器人结构件、电路或 BOM。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/telehuman/pbhc">pbhc</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-booster-gym"></a>
 
 <p align="center">
@@ -1590,7 +2421,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>01. Booster Gym</strong></h3>
+<h3 align="center"><strong>04. Booster Gym</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1623,7 +2454,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>02. Humanoid-Gym</strong></h3>
+<h3 align="center"><strong>05. Humanoid-Gym</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1656,7 +2487,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>03. OpenR1-Multimodal</strong></h3>
+<h3 align="center"><strong>06. OpenR1-Multimodal</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1689,7 +2520,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>04. unitree_IL_lerobot</strong></h3>
+<h3 align="center"><strong>07. unitree_IL_lerobot</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1722,7 +2553,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>05. unitree_rl_gym</strong></h3>
+<h3 align="center"><strong>08. unitree_rl_gym</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1747,7 +2578,7 @@
 
 <a id="project-unitree-rl-lab"></a>
 
-<h3 align="center"><strong>06. unitree_rl_lab</strong></h3>
+<h3 align="center"><strong>09. unitree_rl_lab</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1776,6 +2607,99 @@
 #### 数据采集与遥操作
 
 
+<a id="project-gello"></a>
+
+<p align="center">
+  <img src="datasets-img/gello.jpg"
+       alt="GELLO"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. GELLO</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>低成本通用机械臂遥操作接口，可为多种 follower 机械臂提供直观示教。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>单臂仅需 6 个 Dynamixel 舵机与打印件，成本远低于工业力反馈主手；保持笛卡尔位姿映射，操作者自然拖动即可示教，官方支持 Franka、UR5、AR4、FR3 等 7 种机械臂；提供 Python SDK 与 ROS 2 接口，输出关节轨迹可与 LeRobot 数据格式对接；机构仅需打印与螺丝装配，半天即可完成一台，便于多台并行采集。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>6 个 Dynamixel XM430-W350 级总线舵机、U2D2 串口转接器、12V 电源、3D 打印连杆与握把、M2.5 螺丝与轴承套件；结构件 PETG 打印，重量轻，可单手持握操作。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/wuphilipp/gello_mechanical">gello_mechanical</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-koch-v1-1"></a>
+
+<p align="center">
+  <img src="datasets-img/koch-v1-1.jpg"
+       alt="Koch v1.1"
+       height="300">
+</p>
+
+<h3 align="center"><strong>02. Koch v1.1</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>LeRobot 生态较早的低成本主从机械臂方案，适合模仿学习入门与复现。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>主从双臂各 6 个 Dynamixel XL330 总线舵机，物料成本低，是 LeRobot 入门教程常见硬件；舵机总线串联，单个 USB 控制板即可驱动全部关节，接线极简；官方提供 teleoperate、record、train（ACT 等）与 eval 全流程脚本，一条命令跑通闭环；打印件紧凑便于桌面部署，社区衍生出腕部相机与柔性夹爪等改进。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>主从各 6 个 Dynamixel XL330-M077-T 总线舵机（共 12 个）、USB 串口控制板、5V 电源、2 个 USB 相机（腕部与俯视）、PLA 3D 打印结构件与螺丝轴承套件。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/jess-moss/koch-v1-1">koch-v1-1</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="project-human2humanoid"></a>
+
+<p align="center">
+  <img src="datasets-img/human2humanoid.jpg"
+       alt="human2humanoid"
+       height="300">
+</p>
+
+<h3 align="center"><strong>03. human2humanoid</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>人形机器人全身加双灵巧手的实时遥操作系统，用教师-学生蒸馏得到可部署策略（OmniH2O）。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>教师-学生蒸馏：以 913 维全身遥操作观测训练特权教师策略，再蒸馏出只依赖 VR 可观测量的学生策略，配 DAgger 迭代纠偏；全身与双灵巧手统一遥操作，输入支持 VR 头显、RGB 人体姿态估计（HybrIK）与稀疏关键点；提供 AMASS 到 H1 本体的三步重定向流程：写前向运动学、拟合 SMPL 体型、梯度拟合关键点；训练基于 legged_gym 框架，4096 并行环境可在单张 24GB 显卡上跑通。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>Unitree H1 EDU 整机 + ZED mini 双目相机 + Jetson Orin NX 16GB 机载计算 + 2 个 Inspire 五指灵巧手 + 腕部电机，遥操作可用 Apple Vision Pro 等头显；训练需一台 NVIDIA 工作站与 AMASS 数据集。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/lecar-lab/human2humanoid">human2humanoid</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-aloha2"></a>
 
 <p align="center">
@@ -1784,7 +2708,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>01. ALOHA 2</strong></h3>
+<h3 align="center"><strong>04. ALOHA 2</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1817,7 +2741,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>02. DexCap</strong></h3>
+<h3 align="center"><strong>05. DexCap</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1848,7 +2772,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>03. Dobb-E</strong></h3>
+<h3 align="center"><strong>06. Dobb-E</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1879,7 +2803,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>04. 宇树科技 XR 遥操作</strong></h3>
+<h3 align="center"><strong>07. 宇树科技 XR 遥操作</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1908,6 +2832,37 @@
 #### 教程与知识库
 
 
+<a id="project-ros-motion-planning"></a>
+
+<p align="center">
+  <img src="datasets-img/ros-motion-planning.jpg"
+       alt="ROS 运动规划算法集"
+       height="300">
+</p>
+
+<h3 align="center"><strong>01. ROS 运动规划算法集</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>把二十余种全局与局部规划算法封装成 ROS 插件，配可一键切换的 Gazebo 场景，供 AGV 工程师选型与课堂做算法对比实验。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>全局规划器覆盖 GBFS、Dijkstra、A*、JPS、D*、LPA*、D* Lite、Theta*、Hybrid A*、RRT、RRT*、Informed RRT*、RRT-Connect、Voronoi 以及 ACO、GA、PSO 等进化算法；局部规划器含 PID、LQR、DWA、APF、RPP、MPC 与 TEB，全部走 nav_core 插件接口，改 XML 即换算法；每个算法都带独立 Gazebo 世界与 RViz 配置，同一地图下可直观比较路径长度、平滑度与耗时；提供 Docker 镜像与实机接入说明，仿真调好的插件可原样下放到差速或阿克曼底盘。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件，需 Ubuntu 20.04 + ROS Noetic（Desktop-Full）与相关依赖，也可直接用官方 Docker 镜像；实机阶段需差速轮或阿克曼底盘（带编码器与 IMU）+ 2D 激光雷达 + i5 级工控机或树莓派 4。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/ai-winter/ros_motion_planning">ros_motion_planning</a></td>
+    </tr>
+  </tbody>
+</table>
+
 <a id="project-learn-arduino"></a>
 
 <p align="center">
@@ -1916,7 +2871,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>01. Learn Arduino</strong></h3>
+<h3 align="center"><strong>02. Learn Arduino</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1949,7 +2904,7 @@
        height="300">
 </p>
 
-<h3 align="center"><strong>02. RoboWiki</strong></h3>
+<h3 align="center"><strong>03. RoboWiki</strong></h3>
 
 <table width="100%">
   <tbody>
@@ -1976,7 +2931,7 @@
 
 <a id="project-unitree-guide"></a>
 
-<h3 align="center"><strong>03. 宇树科技机器人控制教程</strong></h3>
+<h3 align="center"><strong>04. 宇树科技机器人控制教程</strong></h3>
 
 <table width="100%">
   <tbody>

@@ -23,10 +23,12 @@
 </p>
 
 <p align="center">
-  ──────────　🆕 <b>2026-11-13 Update</b>　──────────<br>
-  <a href="07-open-source-projects_EN.md"><b>Robot Systems &amp; Open-Source Hardware</b></a>　5 new projects<br>
-  🧍 Humanoids: <a href="07-open-source-projects_EN.md#project-bambot">Bambot</a> (an SO-100 arm plus a LeKiwi base, about $300), <a href="07-open-source-projects_EN.md#project-microban">Microban</a> (a 30 cm fully printable humanoid with 19 Dynamixels), <a href="07-open-source-projects_EN.md#project-otto-diy">Otto DIY</a> (four servos to start)<br>
-  🤖 Mobile dual-arm: <a href="07-open-source-projects_EN.md#project-xlerobot">XLeRobot</a> (about $660, under four hours)　🔌 Desktop: <a href="07-open-source-projects_EN.md#project-reachy-mini">Reachy Mini</a> (an app store wired to LLMs)
+  ──────────　🆕 <b>2026-12-04 Update</b>　──────────<br>
+  <a href="07-open-source-projects_EN.md"><b>Robot Systems &amp; Open-Source Hardware</b></a>　30 new projects<br>
+  🧍 Humanoids: <a href="07-open-source-projects_EN.md#project-poppy-humanoid">Poppy Humanoid</a> (25-DoF education classic), <a href="07-open-source-projects_EN.md#project-zeroth-bot">Zeroth-01 Bot</a> (3D-printed RL sim-to-real), <a href="07-open-source-projects_EN.md#project-hopejr">HOPEJr</a> (full-scale DIY humanoid with dexterous hands)<br>
+  🐕 Quadrupeds &amp; arms: <a href="07-open-source-projects_EN.md#project-stanford-pupper">Stanford Pupper</a>, <a href="07-open-source-projects_EN.md#project-stanford-doggo">Stanford Doggo</a>, <a href="07-open-source-projects_EN.md#project-d1-quadruped">D1 Quadruped</a>, <a href="07-open-source-projects_EN.md#project-so-101">SO-101</a>, <a href="07-open-source-projects_EN.md#project-openarm">OpenArm</a>, <a href="07-open-source-projects_EN.md#project-parol6">PAROL6</a> and more<br>
+  👁️ Perception, models &amp; toolchains: <a href="07-open-source-projects_EN.md#project-pyslam">pySLAM</a>, <a href="07-open-source-projects_EN.md#project-monogs">MonoGS</a>, <a href="07-open-source-projects_EN.md#project-kimera-vio">Kimera-VIO</a>, <a href="07-open-source-projects_EN.md#project-isaac-gr00t">NVIDIA Isaac GR00T</a>, <a href="07-open-source-projects_EN.md#project-rerun">Rerun</a> and more<br>
+  🎮 Data, training &amp; tutorials: <a href="07-open-source-projects_EN.md#project-libero">LIBERO</a>, <a href="07-open-source-projects_EN.md#project-serl">SERL</a>, <a href="07-open-source-projects_EN.md#project-gello">GELLO</a>, <a href="07-open-source-projects_EN.md#project-human2humanoid">human2humanoid</a>, <a href="07-open-source-projects_EN.md#project-ros-motion-planning">ROS Motion Planning</a> and more
 </p>
 
 
