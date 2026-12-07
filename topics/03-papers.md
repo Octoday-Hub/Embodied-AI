@@ -1446,6 +1446,8 @@
 </tbody>
 </table>
 
+- **[arXiv 2026年7月](https://arxiv.org/abs/2607.24079)** Effective Parameters, Real Behavior: Renormalization for Robotics -- From Infinite Electron Mass to Sim-to-Real Gap. 将物理学中的重整化思想引入sim-to-real，模拟器参数取依赖仿真频率和分辨率的“有效值”，并闭式推导有限仿真频率下PD控制的有效阻尼与惯量修正。
+
 - **[arXiv 2026年7月](https://arxiv.org/abs/2607.15065)** DriftWorld: Fast World Modeling through Drifting. 通过漂移实现快速世界建模。
 
 - **[arXiv 2026年7月](https://arxiv.org/abs/2607.06699)** RoboSnap: One-Shot Real-to-Sim Scene Generation. 将单张RGB图像转换为物理稳定的模拟场景。

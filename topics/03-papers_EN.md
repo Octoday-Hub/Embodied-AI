@@ -1460,6 +1460,8 @@
 </tbody>
 </table>
 
+- **[arXiv Jul 2026](https://arxiv.org/abs/2607.24079)** Effective Parameters, Real Behavior: Renormalization for Robotics. Brings renormalization from physics into sim-to-real: simulator parameters take "effective values" that depend on simulation frequency and resolution, with closed-form effective damping and inertia corrections for PD control at finite simulation frequency.
+
 - **[arXiv Jul 2026](https://arxiv.org/abs/2607.15065)** DriftWorld: Fast World Modeling. Fast world modeling through drifting.
 
 - **[arXiv Jul 2026](https://arxiv.org/abs/2607.06699)** RoboSnap: Real-to-Sim Scene Generation. Converts a single RGB image to physically stable simulation-ready scenes.
