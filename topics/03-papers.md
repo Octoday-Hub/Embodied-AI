@@ -1779,6 +1779,21 @@
 
 ## Benchmarks & Evaluation
 
+### [LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)
+
+<table style="width:100%;table-layout:fixed" width="100%">
+<tbody>
+<tr><td style="width:110px;min-width:110px;max-width:110px" width="110">一句话摘要</td><td style="word-wrap:break-word;width:640px;min-width:640px;max-width:640px" width="640">提出具身智能安全评测基准 RoboRisk 与安全护栏 LEASH，无需重新训练规划器即可降低机器人智能体执行任务时的危害率。</td></tr>
+<tr><td style="width:110px;min-width:110px;max-width:110px" width="110">发布时间</td><td style="word-wrap:break-word;width:640px;min-width:640px;max-width:640px" width="640">2026 年 11 月</td></tr>
+<tr><td style="width:110px;min-width:110px;max-width:110px" width="110">机构</td><td style="word-wrap:break-word;width:640px;min-width:640px;max-width:640px" width="640">西交利物浦大学、昆山杜克大学、利物浦大学、新加坡国立大学、法国国家科学研究中心（CNRS）</td></tr>
+<tr><td style="width:110px;min-width:110px;max-width:110px" width="110">特点</td><td style="word-wrap:break-word;width:640px;min-width:640px;max-width:640px" width="640"><ul><li><strong>RoboRisk 安全评测基准</strong>：覆盖任务拒绝、计划修复、执行时危险、指令注入及多轮记忆五类风险。</li><li><strong>三级安全护栏</strong>：在任务、动作和不可逆操作三个层面，结合实时视觉信息审查规划器决策。</li><li><strong>模型无关的安全机制</strong>：无需重新训练规划器，可集成至不同机器人智能体架构。</li></ul></td></tr>
+<tr><td style="width:110px;min-width:110px;max-width:110px" width="110">实验结论</td><td style="word-wrap:break-word;width:640px;min-width:640px;max-width:640px" width="640"><ul><li>GPT-6 Astra 仿真危害率由 <strong>11.23% 降至 0%</strong>。</li><li>四种规划器在真机测试中达到 <strong>84.62% 安全成功率</strong>，未观察到危害事件。</li><li>部分模型仍存在残余风险，安全护栏尚不能完全解决底层运动控制失稳问题。</li></ul></td></tr>
+<tr><td style="width:110px;min-width:110px;max-width:110px" width="110">数据 / 模型</td><td style="word-wrap:break-word;width:640px;min-width:640px;max-width:640px" width="640">RoboRisk（92 项仿真任务 + 13 项真机任务）；LEASH 安全护栏框架；6 种基础模型。</td></tr>
+</tbody>
+</table>
+
+- [项目主页](https://zhuqinfeng1999.github.io/LEASH/) | [GitHub（MIT）](https://github.com/zhuqinfeng1999/LEASH)
+
 ### [GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models](https://arxiv.org/abs/2608.05948)
 
 <table style="width:100%;table-layout:fixed" width="100%">
