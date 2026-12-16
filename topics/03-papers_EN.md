@@ -1809,6 +1809,22 @@
 
 ## Benchmarks & Evaluation
 
+### [LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)
+
+<table style="width:100%;table-layout:fixed" width="100%">
+<tbody>
+<tr><td style="width:110px;min-width:110px;max-width:110px" width="110">One-line summary</td><td style="word-wrap:break-word;width:640px;min-width:640px;max-width:640px" width="640">Introduces RoboRisk, a safety evaluation benchmark, and LEASH, a safety guardrail framework that reduces harmful outcomes in agentic robotics without retraining the planner.</td></tr>
+<tr><td style="width:110px;min-width:110px;max-width:110px" width="110">Release date</td><td style="word-wrap:break-word;width:640px;min-width:640px;max-width:640px" width="640">November 2026</td></tr>
+<tr><td style="width:110px;min-width:110px;max-width:110px" width="110">Organization</td><td style="word-wrap:break-word;width:640px;min-width:640px;max-width:640px" width="640">Xi'an Jiaotong-Liverpool University, Duke Kunshan University, University of Liverpool, National University of Singapore, French National Centre for Scientific Research (CNRS)</td></tr>
+<tr><td style="width:110px;min-width:110px;max-width:110px" width="110">Highlights</td><td style="word-wrap:break-word;width:640px;min-width:640px;max-width:640px" width="640"><ul><li><strong>RoboRisk safety benchmark</strong>: covers five risk categories, including task refusal, plan repair, execution-time hazards, prompt injection, and multi-turn memory.</li><li><strong>Three-level safety guardrails</strong>: evaluates planner decisions at the task, action, and irreversible-operation levels using real-time visual information.</li><li><strong>Model-agnostic safety mechanism</strong>: integrates with different robotic agent architectures without planner retraining.</li></ul></td></tr>
+<tr><td style="width:110px;min-width:110px;max-width:110px" width="110">Results</td><td style="word-wrap:break-word;width:640px;min-width:640px;max-width:640px" width="640"><ul><li>In simulation, the hazard rate of GPT-6 Astra decreased from <strong>11.23% to 0%</strong>.</li><li>Four planners achieved a <strong>84.62% safe success rate</strong> in real-world experiments, with no observed harmful incidents.</li><li>Residual risks remain for some models, particularly those related to low-level motion control instability.</li></ul></td></tr>
+<tr><td style="width:110px;min-width:110px;max-width:110px" width="110">Data / Models</td><td style="word-wrap:break-word;width:640px;min-width:640px;max-width:640px" width="640">RoboRisk (92 simulated tasks and 13 real-world tasks); LEASH safety guardrail framework; six foundation models.</td></tr>
+</tbody>
+</table>
+
+- [Project Page](https://zhuqinfeng1999.github.io/LEASH/) | [GitHub (MIT)](https://github.com/zhuqinfeng1999/LEASH)
+
+
 ### [GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models](https://arxiv.org/abs/2608.05948)
 
 <table style="width:100%;table-layout:fixed" width="100%">
