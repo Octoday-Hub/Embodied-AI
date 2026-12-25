@@ -302,6 +302,9 @@
 - **Intern-Robotics** — [`internrobotics.shlab.org.cn`](https://internrobotics.shlab.org.cn/)
   📄 书生具身全栈框架。上海人工智能实验室开源的具身智能全栈框架，涵盖导航、操作、运动大模型等，推动具身大脑的全栈化与量产。
 
+- **itwalks** — [`github.com/abdumutalipabay0/itwalks`](https://github.com/abdumutalipabay0/itwalks)
+  📄 开源（MIT，Python）的 Coding Agent 技能，为 Agent 画出的小型舵机步行机器人在 MuJoCo 中搜索并测试步态，生成 Arduino / ESP32 / Pico 程序；目前仅限仿真。
+
 - **LeRobot** — [`huggingface.co/docs/lerobot/main/en/index`](https://huggingface.co/docs/lerobot/main/en/index)
   📄 Hugging Face 推出的真实机器人机器学习工具集，提供模型、数据集和训练工具。
 
