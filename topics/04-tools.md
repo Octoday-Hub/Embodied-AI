@@ -665,6 +665,9 @@
 - **OMPL** — [`ompl.kavrakilab.org`](https://ompl.kavrakilab.org)
   📄 开源运动规划库，包含多种经典采样规划算法，常用于路径规划和机械臂规划。
 
+- **qnsai-constraint-bench** - [`github.com/ofraMesseJ/qnsai-constraint-bench`](https://github.com/ofraMesseJ/qnsai-constraint-bench)
+  📄 零依赖 Rust 机器人神经符号安全包络验证器（288.9 ns/op，含 C-ABI FFI 与 ROS 2 封装）及 QUBO 退火多智能体任务分配求解器。
+
 [↑ 回目录](#toc)
 
 <a name="other"></a>
