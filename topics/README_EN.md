@@ -75,7 +75,7 @@ Explore robot systems, embodied models, and robot learning frameworks.
 | **Embodied Models & Platforms** | VLA manipulation models, conversational agents, embodied AI toolchains, and no-code platforms | [Models & Platforms ↗](07-open-source-projects_EN.md#models) |
 | **Data, Training & Tools** | Reinforcement learning, imitation learning, data collection, teleoperation, and introductory tutorials | [Data & Tutorials ↗](07-open-source-projects_EN.md#data) |
 
-**[Browse the Complete Open-Source Project Index →](07-open-source-projects_En.md)**
+**[Browse the Complete Open-Source Project Index →](07-open-source-projects_EN.md)**
 
 
 ### 🛠️ 02 | Open-Source Tools
