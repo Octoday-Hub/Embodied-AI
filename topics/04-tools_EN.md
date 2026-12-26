@@ -305,6 +305,9 @@
 - **Intern-Robotics** — [`internrobotics.shlab.org.cn`](https://internrobotics.shlab.org.cn/)
  📄 Open-source full-stack embodied robotics framework from Shanghai AI Lab, covering navigation and manipulation.
 
+- **itwalks** — [`github.com/abdumutalipabay0/itwalks`](https://github.com/abdumutalipabay0/itwalks)
+ 📄 Open-source (MIT) coding-agent skill in Python that finds and tests gaits in MuJoCo for small servo-driven legged robots drawn by the agent, and writes the Arduino, ESP32 or Pico program. Simulation only so far.
+
 - **LeRobot** — [`huggingface.co/docs/lerobot/main/en/index`](https://huggingface.co/docs/lerobot/main/en/index)
  📄 Hugging Face real-world robot ML toolkit with models, datasets, and training utilities.
 
