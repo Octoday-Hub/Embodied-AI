@@ -43,21 +43,24 @@
 
 
 **🤖 机器人项目（按首字母排序）**
-  - [🦾 1. 整机与开源硬件](#硬件整机)
-    - [人形机器人](#hardware-humanoid)
-    - [四足机器人](#hardware-quadruped)
-    - [机械臂与桌面机器人](#hardware-arms)
-    - [移动机器人](#hardware-mobile)
-  - [👁️ 2. 感知与操作算法](#感知操作)
-    - [SLAM 与感知](#algo-slam)
-    - [抓取与操作](#algo-grasping)
-  - [🧠 3. 具身模型与平台工具链](#模型平台)
-    - [具身模型](#model-vla)
-    - [平台与工具链](#model-platform)
-  - [🛠️ 4. 数据、训练与遥操作](#数据训练)
-    - [学习与训练框架](#data-rl)
-    - [数据采集与遥操作](#data-teleop)
-    - [教程与知识库](#data-tutorial)
+- [机器人系统与开源硬件](#机器人系统与开源硬件)
+  - [目录](#目录)
+  - [🤖 机器人项目](#-机器人项目)
+    - [🦾 1. 整机与开源硬件](#-1-整机与开源硬件)
+      - [人形机器人](#人形机器人)
+      - [四足机器人](#四足机器人)
+      - [机械臂与桌面机器人](#机械臂与桌面机器人)
+      - [移动机器人](#移动机器人)
+    - [👁️ 2. 感知与操作算法](#️-2-感知与操作算法)
+      - [SLAM 与感知](#slam-与感知)
+      - [抓取与操作](#抓取与操作)
+    - [🧠 3. 具身模型与平台工具链](#-3-具身模型与平台工具链)
+      - [具身模型](#具身模型)
+      - [平台与工具链](#平台与工具链)
+    - [🛠️ 4. 数据、训练与遥操作](#️-4-数据训练与遥操作)
+      - [学习与训练框架](#学习与训练框架)
+      - [数据采集与遥操作](#数据采集与遥操作)
+      - [教程与知识库](#教程与知识库)
 
    
 
@@ -2053,10 +2056,72 @@
   </tbody>
 </table>
 
-配套资料：<a href="https://gr1-manipulation.github.io/">项目主页</a> · <a href="https://arxiv.org/abs/2312.13139">arXiv 论文</a>
+<a id="project-lento-1-0"></a>
+<p align="center">
+  <img src="datasets-img/lento-1-0.jpg"
+       alt="Lento 1.0"
+       height="300">
+</p>
+<h3 align="center"><strong>05. Lento 1.0</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>RLinf 团队开源的通用机器人智能体模型，基于约 270 亿参数视觉语言模型，用最小完备接口 Min ARI 实现实时 Robot-Use Agent，并配套 RUAInfer 推理框架。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>仅用仿真交互轨迹后训练；提出 Min ARI 接口，把机器人操作集中于语义空间定位、三维相对运动与闭环验证纠错，降低学习难度与推理开销；配套 RUAInfer 支持多模型协同推理与异步执行；Franka 真机无相关真机训练轨迹下 40 次测试完成 33 次，成功率 82.5%，稳定状态动作决策延迟约 0.89 秒。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件为主；模型权重与 RUAInfer 推理框架开源，可部署于支持 VLM 推理的 GPU 环境；真机验证使用 Franka 机械臂。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/RLinf">RLinf</a></td>
+    </tr>
+  </tbody>
+</table>
+
+配套资料：<a href="https://arxiv.org/abs/2612.18627">原始论文</a> · <a href="https://huggingface.co/RLinf/Lento-1.0">Hugging Face 模型权重</a>
 
 
 <a id="model-platform"></a>
+
+<a id="project-neso"></a>
+
+<p align="center">
+  <img src="datasets-img/neso.jpg"
+       alt="Neso"
+       height="300">
+</p>
+
+<h3 align="center"><strong>06. Neso</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>MolinX 开源的 Robot-Use Agent 系列，含 27B 与 4B 两种参数规模，仅通过仿真强化学习训练即可直接输出末端执行器指令，并开源 Neso-18K 成功轨迹数据集。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>Neso-27B 在 LIBERO-Spatial 仿真任务中通过强化学习自主探索，无需专家示范；采用分层任务训练、可验证任务进度奖励与动态上下文管理降低训练难度；将 27B 的成功轨迹蒸馏给 Neso-4B 并继续 RL；LIBERO-Spatial 成功率 Neso-27B 70.6%、Neso-4B 71.6%；OpenArm 真机四任务 40 次测试成功 12 次（30%）。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件模型；训练在仿真环境（LIBERO-Spatial）中完成；真机验证使用 OpenArm 平台，训练阶段使用单臂 Franka。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/molinx-ai/Neso">Neso</a></td>
+    </tr>
+  </tbody>
+</table>
+
+配套资料：<a href="https://arxiv.org/abs/2612.02557">技术报告</a> · <a href="https://huggingface.co/molinx-ai/Neso-27B">Neso-27B 权重</a> · <a href="https://huggingface.co/molinx-ai/Neso-4B">Neso-4B 权重</a> · <a href="https://huggingface.co/datasets/molinx-ai/Neso-18K">Neso-18K 数据集</a>
 
 #### 平台与工具链
 
@@ -2305,6 +2370,199 @@
   </tbody>
 </table>
 
+<a id="project-embodichain"></a>
+
+<p align="center">
+  <img src="datasets-img/embodichain.jpg"
+       alt="EmbodiChain"
+       height="300">
+</p>
+
+<h3 align="center"><strong>09. EmbodiChain</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>DexForce 团队推出的 Real2Sim、Gen2Sim、物理仿真、机器人任务执行与神经动力学学习统一开发平台，核心引擎 DexSim 支持 GPU 并行多物理场模拟。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>覆盖刚体、关节机器人、可变形物体与流体，提供 RGB、深度、分割与三维高斯渲染；把可复用原子技能组合为任务程序，同一任务可跨兼容本体与仿真场景执行；支持数据生产、模仿学习与强化学习；单臂倒水、双臂倒水、桌面整理真机成功率分别约 85%、80%、80%。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件平台，支持与 RLinf、LeRobot 等训练框架集成；仿真与训练需 NVIDIA GPU 环境，真机部署需对应机器人本体。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/DexForce/EmbodiChain">EmbodiChain</a></td>
+    </tr>
+  </tbody>
+</table>
+
+配套资料：<a href="https://arxiv.org/abs/2612.18550">技术报告</a> · <a href="https://dexforce.github.io/EmbodiChain/main/index.html">开发文档</a>
+
+<a id="project-inspatio-r2s2r"></a>
+
+<p align="center">
+  <img src="datasets-img/inspatio-r2s2r.jpg"
+       alt="InSpatio-R2S2R"
+       height="300">
+</p>
+
+<h3 align="center"><strong>10. InSpatio-R2S2R</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>InSpatio 开源的 Real2Sim2Real 完整工程，提供真实机器人工作站重建、仿真数据采集、模型训练到真机部署的全流程。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>利用真实工位标定数据与图像重建 MuJoCo 仿真环境，在 22 类商品上生成 4400 条仿真操作示范，并用材质与光照随机化扩大视觉多样性；开放统一实验条件，可直接比较 VLA、WAM 与 Code-as-Policy 三条路线；双臂 PiPER 真机实验中 π0.5 在分布内/陌生环境/陌生物体成功率 92.0%/88.6%/80.0%。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>真实机器人工作站用于重建与部署，双臂 PiPER 机械臂用于真机实验；训练与仿真需 GPU 环境，依赖 MuJoCo 等仿真工具链。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/inspatio/InSpatio-R2S2R">InSpatio-R2S2R</a></td>
+    </tr>
+  </tbody>
+</table>
+配套资料：<a href="https://arxiv.org/abs/2612.21930">技术报告</a> · <a href="https://r2s2r.inspatio.com/">官方项目页</a> · <a href="https://huggingface.co/datasets/inspatio/R2S2R">Hugging Face 仿真数据集</a>
+
+<a id="project-omnicore-robotdriver"></a>
+
+<p align="center">
+  <img src="datasets-img/omnicore-robotdriver.jpg"
+       alt="OmniCore RobotDriver"
+       height="300">
+</p>
+
+<h3 align="center"><strong>11. OmniCore RobotDriver</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>ABB 推出的 OmniCore 控制器客户端库，提供原生 C++、Python 接口及官方 ROS 2 驱动，让工业机械臂接入 ROS 2、AI Agent 与机器人学习生态。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>支持通过 EGMC 实时流式传输位置与指令；高频反馈信号可用于精确记录运动数据以训练 AI 模型；Python 接口支持 Agentic AI 将自然语言任务转为机器人指令；覆盖 ABB 工业机器人与协作机器人产品线。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>需配备 OmniCore 控制器的 ABB 工业机器人/协作机器人；软件侧依赖 ROS 2、C++ 或 Python 环境；驱动本体为 ABB 官方产品，具体兼容性与授权按官方要求确认。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/ABB-Robotics/abb_robotics_omnicore_robotdriver_docs">OmniCore RobotDriver 文档</a></td>
+    </tr>
+  </tbody>
+</table>
+配套资料：<a href="https://new.abb.com/news/detail/127575/abb-robotics-launches-omnicore-robotdriver">ABB 官方发布</a>
+<a id="project-reset"></a>
+
+<p align="center">
+  <img src="datasets-img/reset-vla.jpg"
+       alt="ReSET"
+       height="300">
+</p>
+
+<h3 align="center"><strong>12. ReSET</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>ReSET（Resetting Sequential Evidence Testing）是一种轻量级 VLA 失败监测方法，通过持续观察动作序列变化，在机器人彻底失败前触发上层 Robot-Use Agent 介入。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>仅使用回合级成功/失败标签监督，无需逐帧标注；采用自重置 Shiryaev-Roberts 序贯统计量累积异常证据，短暂波动可自行重置以减少误报；在三类 VLA、三个基准的七组实验中，失败识别时效性与稳定性优于多种对照方法；触发 RUA 接管后可改善异常任务的闭环恢复表现。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件监测模块，可独立部署于已有 VLA 策略之上，无需重新训练整个模型；实验覆盖 LIBERO、LIBERO-Plus、VLABench 等仿真基准。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td>暂未核实到官方 GitHub 仓库</td>
+    </tr>
+  </tbody>
+</table>
+
+配套资料：<a href="https://arxiv.org/abs/2612.24820">原始论文</a>
+
+<a id="project-ruabench"></a>
+
+<p align="center">
+  <img src="datasets-img/ruabench.jpg"
+       alt="RUABench"
+       height="300">
+</p>
+
+<h3 align="center"><strong>13. RUABench</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>RUABench 是面向动态机器人操作的评测框架，提供四种逐步逼近真实执行条件的时间模式，用于对比智能体在离线、时间约束及实时运行条件下的表现。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>覆盖单臂与双臂机器人、平行夹爪与灵巧手；提供统一非阻塞交互接口及运行时间监测机制，便于分析感知、推理与动作执行之间的时间分配；团队发现部分智能体中重复三维空间查询及机器人状态查询的工具调用占比最高达 74.7%；可用于验证状态缓存、异步推理、动作并行执行及动态任务调度等优化方案。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>纯软件评测框架，支持仿真与真机环境；面向 RUA 与具身 Agent 开发，依赖 GPU 推理环境。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/RLinf/RUABench">RUABench</a></td>
+    </tr>
+  </tbody>
+</table>
+
+配套资料：<a href="https://arxiv.org/abs/2612.25287">原始论文</a>
+<a id="project-skydive-robotics"></a>
+
+<p align="center">
+  <img src="datasets-img/skydive-robotics.jpg"
+       alt="Skydive 相关机器人项目"
+       height="300">
+</p>
+
+<h3 align="center"><strong>14. Skydive 相关机器人项目</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>围绕 OpenAI Skydive 开展的机器人相关项目汇总，截至 12 月 17 日已收录 174 项，涉及机械臂、人形机器人、灵巧手等多种本体。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>将机器人控制能力封装为通用智能体能够理解的交互界面，减少针对每种机器人重新设计高层决策系统的工作量；典型案例包括北京大学 DAGroup 的 PyRUA-Skydive，通过约 15 Hz 多路摄像头传输与深度信息将屏幕点击转换为三维空间坐标；已有团队在约 66 秒内完成积木装盒、37 秒内将汽水罐放入抽屉；现阶段实时性仍是局限，目标物体持续移动时延迟可能累积。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>涉及机械臂、人形机器人、灵巧手等多种本体；方案以屏幕交互 + 视觉传输 + 模型推理为主，对具体硬件无统一要求。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td>暂未核实到单一官方 GitHub 仓库，项目汇总见 Awesome Skydive Robotics</td>
+    </tr>
+  </tbody>
+</table>
+
+配套资料：<a href="https://www.ithome.com/1/043/240.htm">IT 之家报道</a>
 
 ---
 
@@ -2828,6 +3086,65 @@
 
 
 <a id="data-tutorial"></a>
+<a id="project-robowrist-1k"></a>
+
+<p align="center">
+  <img src="datasets-img/robowrist-1k.jpg"
+       alt="RoboWrist-1K"
+       height="300">
+</p>
+
+<h3 align="center"><strong>08. RoboWrist-1K</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>BitRobot 联合 Grounded Superintelligence 发布的人类第一人称双手操作数据集，覆盖约 1000 小时真实双手工作过程，通过六路头部相机及左右手腕相机同步采集。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>约 10 万条片段、覆盖 1000 多项真实任务；六路头部相机 + 左右腕部相机全同步，保留抓取、工具接触及局部遮挡等接触视角细节；每条数据提供真实尺度头部位姿、每只手 21 个三维关键点、MANO 手部参数及带时间戳的任务步骤描述；CC BY 4.0 许可，实际访问需申请审核。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>采集端为六摄像头 RoboCap 装置加两个腕部相机；数据以视频 + 三维标注形式发布，使用端需自行解决动作重定向与接触状态推断。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td>暂未核实到官方 GitHub 仓库</td>
+    </tr>
+  </tbody>
+</table>
+
+配套资料：<a href="https://huggingface.co/datasets/BitRobot/RoboWrist-1K">Hugging Face 数据集</a>
+
+<a id="project-xrzero-g1"></a>
+
+<h3 align="center"><strong>09. XRZero-G1</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>摘要</strong></td>
+      <td>自变量 XRZero-G1 开源的 100 小时无本体数据预览集，配套数据回放工具与技术报告，面向无本体数据采集与跨本体策略训练。</td>
+    </tr>
+    <tr>
+      <td><strong>特点</strong></td>
+      <td>提供 UMI Viewer、LeRobot v3 格式转换工具及示例操作轨迹；团队对时间错位、轨迹跳变及动作标注进行自动检查，将视觉与运动数据同步偏差控制在 30 Hz 下小于 3 帧（100 毫秒以内）；支持单臂、双臂与移动操作的无本体人类示范采集；技术报告覆盖便携 VIO 采集保真度、数据自动清洗、触觉迁移与固定预算 UMI DAgger。</td>
+    </tr>
+    <tr>
+      <td><strong>硬件<br>方案</strong></td>
+      <td>采集端为头戴式视觉惯性接口加两个手持夹爪，支持头部与腕部视角、夹爪状态及可选触觉/六维力信号；部署目标包括 QUANTA X1 Pro、QUANTA X2、TeleTwin Desktop 等平台。</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub<br>链接</strong></td>
+      <td><a href="https://github.com/X-Square-Robot/XRZero-G1">XRZero-G1</a></td>
+    </tr>
+  </tbody>
+</table>
+
+配套资料：<a href="https://huggingface.co/datasets/X-Square-Robot/XRZero-G1-Data-Preview-100h">100 小时数据预览集</a> · <a href="https://github.com/X-Square-Robot/XRZero-G1/blob/main/docs/">技术报告 PDF</a>
 
 #### 教程与知识库
 

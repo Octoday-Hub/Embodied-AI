@@ -46,21 +46,24 @@ projects suited to their needs.
 
 
 **🤖 Robot Projects (sorted alphabetically)**
-  - [🦾 1. Robot Systems & Open-Source Hardware](#hardware)
-    - [Humanoid Robots](#hardware-humanoid)
-    - [Quadruped Robots](#hardware-quadruped)
-    - [Robotic Arms & Desktop Robots](#hardware-arms)
-    - [Mobile Robots](#hardware-mobile)
-  - [👁️ 2. Perception & Manipulation Algorithms](#perception)
-    - [SLAM & Perception](#algo-slam)
-    - [Grasping & Manipulation](#algo-grasping)
-  - [🧠 3. Embodied Models & Platform Toolchains](#models)
-    - [Embodied Models](#model-vla)
-    - [Platforms & Toolchains](#model-platform)
-  - [🛠️ 4. Data, Training & Teleoperation](#data)
-    - [Learning & Training Frameworks](#data-rl)
-    - [Data Collection & Teleoperation](#data-teleop)
-    - [Tutorials & Knowledge Bases](#data-tutorial)
+- [Robot Systems \& Open-Source Hardware](#robot-systems--open-source-hardware)
+  - [Contents](#contents)
+  - [🤖 Robot Projects](#-robot-projects)
+    - [🦾 1. Robot Systems \& Open-Source Hardware](#-1-robot-systems--open-source-hardware)
+      - [Humanoid Robots](#humanoid-robots)
+      - [Quadruped Robots](#quadruped-robots)
+      - [Robotic Arms \& Desktop Robots](#robotic-arms--desktop-robots)
+      - [Mobile Robots](#mobile-robots)
+    - [👁️ 2. Perception \& Manipulation Algorithms](#️-2-perception--manipulation-algorithms)
+      - [SLAM \& Perception](#slam--perception)
+      - [Grasping \& Manipulation](#grasping--manipulation)
+    - [🧠 3. Embodied Models \& Platform Toolchains](#-3-embodied-models--platform-toolchains)
+      - [Embodied Models](#embodied-models)
+      - [Platforms \& Toolchains](#platforms--toolchains)
+    - [🛠️ 4. Data, Training \& Teleoperation](#️-4-data-training--teleoperation)
+      - [Learning \& Training Frameworks](#learning--training-frameworks)
+      - [Data Collection \& Teleoperation](#data-collection--teleoperation)
+      - [Tutorials \& Knowledge Bases](#tutorials--knowledge-bases)
 
 
 <a id="existing-projects"></a> <a id="open-source-projects"></a>
@@ -2141,6 +2144,74 @@ Related resources: <a href="https://gr1-manipulation.github.io/">项目主页</a
 
 <a id="model-platform"></a>
 
+<a id="project-lento-1-0"></a>
+
+<p align="center">
+  <img src="datasets-img/lento-1-0.jpg"
+       alt="Lento 1.0"
+       height="300">
+</p>
+
+<h3 align="center"><strong>05. Lento 1.0</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A general-purpose Robot-Use Agent model from the RLinf team, built on a ~27B-parameter vision-language model and a minimal complete agent-robot interface (Min ARI) for real-time control, with the RUAInfer inference framework.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Post-trained only on simulated interaction trajectories; Min ARI concentrates manipulation on semantic spatial grounding, 3D relative motion and closed-loop verification/correction, cutting learning difficulty and inference overhead; RUAInfer supports multi-model collaborative reasoning and asynchronous execution; on a Franka arm with no target-task real-robot training trajectories, it completed 33 of 40 tests (82.5% success) with about 0.89 s action-decision latency in steady state.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Mostly software: model weights and the RUAInfer inference framework are open, deployable on a GPU environment supporting VLM inference; real-robot validation used a Franka arm.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/RLinf/RPent">RPent</a></td>
+    </tr>
+  </tbody>
+</table>
+
+Related resources: <a href="https://arxiv.org/abs/2612.18627">Original paper</a> · <a href="https://huggingface.co/RLinf/Lento-1.0">Hugging Face weights</a>
+
+<a id="project-neso"></a>
+
+<p align="center">
+  <img src="datasets-img/neso.jpg"
+       alt="Neso"
+       height="300">
+</p>
+
+<h3 align="center"><strong>06. Neso</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>MolinX's open-source Robot-Use Agent family in 27B and 4B sizes, trained purely with simulation reinforcement learning to output end-effector commands, together with the Neso-18K successful-trajectory dataset.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Neso-27B explores LIBERO-Spatial via RL without expert demonstrations; hierarchical task training, verifiable task-progress rewards and dynamic context management ease training; successful trajectories from 27B are distilled into Neso-4B before further RL; LIBERO-Spatial success is 70.6% for Neso-27B and 71.6% for Neso-4B; on four real OpenArm tasks over 40 trials Neso-27B succeeded 12 times (30%).</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software model; training happens in simulation (LIBERO-Spatial); real-robot validation used the OpenArm platform, with a single Franka arm during training.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/molinx-ai/Neso">Neso</a></td>
+    </tr>
+  </tbody>
+</table>
+
+Related resources: <a href="https://arxiv.org/abs/2612.02557">Technical report</a> · <a href="https://huggingface.co/molinx-ai/Neso-27B">Neso-27B weights</a> · <a href="https://huggingface.co/molinx-ai/Neso-4B">Neso-4B weights</a> · <a href="https://huggingface.co/datasets/molinx-ai/Neso-18K">Neso-18K dataset</a>
+
+
+
 #### Platforms & Toolchains
 
 
@@ -2388,6 +2459,203 @@ Related resources: <a href="https://www.viam.com/">官网</a>
   </tbody>
 </table>
 
+<a id="project-embodichain"></a>
+
+<p align="center">
+  <img src="datasets-img/embodichain.jpg"
+       alt="EmbodiChain"
+       height="300">
+</p>
+
+<h3 align="center"><strong>09. EmbodiChain</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A unified development platform from the DexForce team combining Real2Sim, Gen2Sim, physics simulation, robot task execution and neural dynamics learning, with the DexSim engine supporting GPU-parallel multi-physics simulation.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Covers rigid bodies, articulated robots, deformable objects and fluids, with RGB, depth, segmentation and 3D Gaussian rendering; reusable atomic skills compose into task programs executable across compatible embodiments and scenes; supports data production, imitation learning and reinforcement learning; real-robot success was about 85% for single-arm pouring, 80% for dual-arm pouring and 80% for tabletop tidying.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software platform integrating with RLinf, LeRobot and other training frameworks; simulation and training need an NVIDIA GPU environment, real deployment needs the corresponding robot body.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/DexForce/EmbodiChain">EmbodiChain</a></td>
+    </tr>
+  </tbody>
+</table>
+
+Related resources: <a href="https://arxiv.org/abs/2612.18550">Technical report</a> · <a href="https://dexforce.github.io/EmbodiChain/main/index.html">Documentation</a>
+
+<a id="project-inspatio-r2s2r"></a>
+
+<p align="center">
+  <img src="datasets-img/inspatio-r2s2r.jpg"
+       alt="InSpatio-R2S2R"
+       height="300">
+</p>
+
+<h3 align="center"><strong>10. InSpatio-R2S2R</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>InSpatio's open Real2Sim2Real pipeline covering real robot workstation reconstruction, simulated data collection, model training and real-robot deployment.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Rebuilds a MuJoCo simulation from real workstation calibration and imagery, generating 4400 simulated demonstrations across 22 product classes with material and lighting randomisation; the unified setup lets VLA, WAM and Code-as-Policy routes be compared directly; in dual-arm PiPER real tests π0.5 reached 92.0%/88.6%/80.0% success in-distribution / unseen environment / unseen object.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>A real robot workstation for reconstruction and deployment, dual PiPER arms for real tests; training and simulation need a GPU environment and depend on MuJoCo and related tools.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/inspatio/InSpatio-R2S2R">InSpatio-R2S2R</a></td>
+    </tr>
+  </tbody>
+</table>
+
+Related resources: <a href="https://arxiv.org/abs/2612.21930">Technical report</a> · <a href="https://r2s2r.inspatio.com/">Project page</a> · <a href="https://huggingface.co/datasets/inspatio/R2S2R">Hugging Face dataset</a>
+
+<a id="project-omnicore-robotdriver"></a>
+
+<p align="center">
+  <img src="datasets-img/omnicore-robotdriver.jpg"
+       alt="OmniCore RobotDriver"
+       height="300">
+</p>
+
+<h3 align="center"><strong>11. OmniCore RobotDriver</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>ABB's OmniCore controller client library providing native C++ and Python interfaces plus an official ROS 2 driver, connecting industrial arms to ROS 2, AI agents and robot-learning ecosystems.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Streams positions and commands in real time through EGMC; high-rate feedback enables precise motion logging for training AI models; the Python interface lets agentic AI translate natural-language tasks into robot commands; covers ABB industrial and collaborative robot lines.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Requires an ABB industrial/collaborative robot with an OmniCore controller; software side needs ROS 2, C++ or Python; the driver itself is an ABB product — confirm compatibility and licensing with ABB.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/ABB-Robotics/abb_robotics_omnicore_robotdriver_docs">OmniCore RobotDriver docs</a></td>
+    </tr>
+  </tbody>
+</table>
+
+Related resources: <a href="https://new.abb.com/news/detail/127575/abb-robotics-launches-omnicore-robotdriver">ABB announcement</a>
+
+<a id="project-reset"></a>
+
+<p align="center">
+  <img src="datasets-img/reset-vla.jpg"
+       alt="ReSET"
+       height="300">
+</p>
+
+<h3 align="center"><strong>12. ReSET</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>ReSET (Resetting Sequential Evidence Testing) is a lightweight VLA failure monitor that watches action-sequence evolution to trigger upper-level Robot-Use Agent intervention before the robot fails outright.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Supervised only by episode-level success/failure labels, with no per-frame error onset annotation; a self-resetting Shiryaev-Roberts statistic accumulates anomaly evidence and resets after transient fluctuations to cut false alarms; across seven cohorts covering three VLAs and three benchmarks it beats several baselines in timeliness and stability; triggering RUA takeover improves closed-loop recovery on alarmed episodes.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software monitor deployable on top of an existing frozen VLA policy without retraining the whole model; experiments span simulation benchmarks such as LIBERO, LIBERO-Plus and VLABench.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td>No official GitHub repository could be verified</td>
+    </tr>
+  </tbody>
+</table>
+
+Related resources: <a href="https://arxiv.org/abs/2612.24820">Original paper</a>
+
+<a id="project-ruabench"></a>
+
+<p align="center">
+  <img src="datasets-img/ruabench.jpg"
+       alt="RUABench"
+       height="300">
+</p>
+
+<h3 align="center"><strong>13. RUABench</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>RUABench is a dynamic manipulation benchmark framework offering four timing modes that approach real execution conditions, so agents can be compared offline, under time constraints and in real time.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Covers single- and dual-arm robots with parallel grippers and dexterous hands; provides a unified non-blocking interaction interface and runtime monitoring to analyse how time splits across perception, reasoning and action; some agents spent up to 74.7% of tool calls on repeated 3D spatial and robot-state queries; useful for validating state caching, asynchronous inference, parallel action execution and dynamic scheduling.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Pure software benchmark supporting simulation and real-robot environments; aimed at RUA and embodied-agent developers, needs a GPU inference environment.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/RLinf/RUABench">RUABench</a></td>
+    </tr>
+  </tbody>
+</table>
+
+Related resources: <a href="https://arxiv.org/abs/2612.25287">Original paper</a>
+
+<a id="project-skydive-robotics"></a>
+
+<p align="center">
+  <img src="datasets-img/skydive-robotics.jpg"
+       alt="Skydive Robotics Projects"
+       height="300">
+</p>
+
+<h3 align="center"><strong>14. Skydive Robotics Projects</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A roundup of robotics projects built around OpenAI Skydive, with 174 entries as of 17 December, spanning arms, humanoids, dexterous hands and other embodiments.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Wraps robot control capabilities into interfaces general agents can understand, reducing per-robot high-level decision-system work; a representative case is Peking University DAGroup's PyRUA-Skydive, which streams ~15 Hz multi-camera video and uses depth to convert on-screen clicks into 3D coordinates; teams have assembled blocks into a box in ~66 s with dual arms and placed a soda can into a drawer in 37 s in simulation on a Unitree G1; real-time behaviour remains a limitation as latency accumulates when targets keep moving.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Spans arms, humanoids, dexterous hands and other bodies; solutions centre on screen interaction, visual streaming and model inference, with no single hardware requirement.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td>No single official GitHub repository could be verified; see the Awesome Skydive Robotics list</td>
+    </tr>
+  </tbody>
+</table>
+
+Related resources: <a href="https://www.ithome.com/1/043/240.htm">ITHome report</a>
 
 ------------------------------------------------------------------------
 
@@ -2911,6 +3179,68 @@ Related resources: <a href="https://arxiv.org/abs/2406.09246">论文（arXiv）<
 
 
 <a id="data-tutorial"></a>
+
+<a id="project-robowrist-1k"></a>
+
+<p align="center">
+  <img src="datasets-img/robowrist-1k.jpg"
+       alt="RoboWrist-1K"
+       height="300">
+</p>
+
+<h3 align="center"><strong>08. RoboWrist-1K</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>A first-person human bimanual manipulation dataset from BitRobot and Grounded Superintelligence covering about 1000 hours of real two-handed work, captured with six head cameras plus left and right wrist cameras.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>About 100k clips over 1000+ real tasks; six head cameras and two wrist cameras synchronised to preserve contact-view details such as grasps, tool contact and local occlusion; each record includes metric head pose, 21 3D keypoints per hand, MANO hand parameters and timestamped task-step descriptions; CC BY 4.0 licensed, access by application.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Capture rig is a six-camera RoboCap plus two wrist cameras; released as video plus 3D annotations, with retargeting and contact-state inference left to the user.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td>No official GitHub repository could be verified</td>
+    </tr>
+  </tbody>
+</table>
+
+Related resources: <a href="https://huggingface.co/datasets/BitRobot/RoboWrist-1K">Hugging Face dataset</a>
+
+<a id="project-xrzero-g1"></a>
+
+
+
+<h3 align="center"><strong>09. XRZero-G1</strong></h3>
+
+<table width="100%">
+  <tbody>
+    <tr>
+      <td><strong>Summary</strong></td>
+      <td>X Square Robot's open 100-hour robot-free data preview set, with replay tools and a technical report for robot-free data capture and cross-embodiment policy training.</td>
+    </tr>
+    <tr>
+      <td><strong>Features</strong></td>
+      <td>Ships a UMI Viewer, a LeRobot v3 converter and sample trajectories; automated checks cover timing misalignment, trajectory jumps and action labels, targeting visual-motion sync error under 3 frames at 30 Hz (within 100 ms); supports single-arm, bimanual and mobile robot-free human demonstrations; the report covers portable VIO fidelity, automated curation, tactile transfer and fixed-budget UMI DAgger.</td>
+    </tr>
+    <tr>
+      <td><strong>Hardware <br> plan</strong></td>
+      <td>Capture uses a head-mounted visual-inertial interface with two handheld grippers, recording head and wrist views, gripper state and optional tactile/6-axis force signals; deployment targets include QUANTA X1 Pro, QUANTA X2 and TeleTwin Desktop.</td>
+    </tr>
+    <tr>
+      <td><strong>GitHub <br> link</strong></td>
+      <td><a href="https://github.com/X-Square-Robot/XRZero-G1">XRZero-G1</a></td>
+    </tr>
+  </tbody>
+</table>
+
+Related resources: <a href="https://huggingface.co/datasets/X-Square-Robot/XRZero-G1-Data-Preview-100h">100h data preview</a> · <a href="https://github.com/X-Square-Robot/XRZero-G1/blob/main/docs/">Technical report PDF</a>
 
 #### Tutorials & Knowledge Bases
 
