@@ -219,6 +219,7 @@
 | **Dassault Systèmes**          | 提供3D设计与仿真软件，支持机器人的设计、仿真与生产管理，其DELMIA软件用于机器人路径规划与生产流程优化。 | `3D设计` `仿真`           | [官网](https://www.3ds.com/)                                 |
 | **Denso Wave**                 | 电装提供工业机器人及自动化方案，专注汽车电子与智能制造领域，其小型高速机器人被广泛用于电子元件装配。 | `工业机器人` `整机`       | [官网](https://www.denso-wave.com/)                          |
 | **Dexterity**                  | Dexterity专注于机器人灵活操作，通过感知、推理和行动闭环，使机器人能够在非结构化物理环境中完成精细操作任务，如仓库拣选、物流处理等，解决复杂码垛和非结构化物料搬运挑战。 | `仓储物流` `整机`         | [官网](https://www.dexterity.ai)                             |
+| **Digital Twin Security**      | Digital Twin Security 是一家机器人安全测试公司，在仿真中对机器人和物理 AI 做压力测试与红队测试，找出它们会如何失效。公司有三款产品：供团队测试自家机器人的自助仿真平台、由其团队执行的私有红队测试，以及专为机器人打造的越狱防护 Spectre。 | `仿真测试` `机器人安全`   | [官网](https://digitaltwinsecurity.ai)                       |
 | **Diligent Robotics**          | Diligent Robotics开发机器人助手Moxi帮助医护人员完成日常任务。Moxi能够在医院中自主完成运送物资、拿取设备等非面向患者的工作，支持医院内部物流和常规运输任务。 | `服务机器人` `医疗康复`   | [官网](https://www.diligentrobots.com)                       |
 | **Doosan Robotics**            | 韩国协作机器人龙头，全球市场占有率第四，在20kg以上高有效载荷协作机器人市场中稳居第一，提供AI驱动的机器人解决方案。 | `协作机器人` `整机`       | [官网](https://www.doosanrobotics.com/)                      |
 | **Epoch Robotics**             | Epoch Robotics专注于通用人形机器人研发，致力于开发具备高度自主学习和适应能力的智能机器人，解决制造业、物流业及家庭服务中的复杂任务。强调软硬件一体化设计，推动机器人从专用向通用场景延伸。 | `人形` `仓储物流`         | [官网](http://www.jrauto.com)                                |
